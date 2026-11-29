@@ -1,6 +1,7 @@
 'use client';
 import React, { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { motion, useInView } from 'framer-motion';
 import { Bitter } from 'next/font/google';
 import { T_VISA_IMAGE_METADATA } from './tVisaImagesMeta';
@@ -76,6 +77,53 @@ const HeroSection = ({ experienceYears = 15 }) => {
             <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl">
               Survivors from human trafficking carry invisible wounds of fear and exhaustion. For those victims, a humanitarian visa provides legal protection to heal. However they struggle with petitioning for strict eligibility rules and complex paperwork. T visa lawyer can help you secure legal status, work authorization and path to green card. If you need a trusted t visa lawyer near me, Attorney Hardam Tripathi provides responsive legal service throughout Florida and across the United States.
             </p>
+
+            {/* CTA Action Buttons using Primary red-700 Color */}
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-6 w-full sm:w-auto mt-10">
+              {/* Primary Consultation Button - red-700 */}
+              <Link
+                href="/appointment"
+                className="group relative inline-flex items-center justify-center gap-3 px-8 py-4 bg-red-700 hover:bg-red-800 text-white font-bold text-sm sm:text-base tracking-wider uppercase rounded-md sm:rounded-full shadow-xl shadow-red-900/30 transition-all duration-300 transform hover:-translate-y-0.5"
+              >
+                <svg
+                  className="w-5 h-5 text-white transition-transform duration-300 group-hover:scale-110"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+                <span>SCHEDULE CONSULTATION</span>
+              </Link>
+
+              {/* Secondary Outline Button - red-700 border */}
+              <Link
+                href="tel:(863)-599-6735"
+                className="group relative inline-flex items-center justify-center gap-3 px-8 py-4 bg-transparent hover:bg-red-700/20 text-white border-2 border-red-700 hover:border-red-600 font-bold text-sm sm:text-base tracking-wider uppercase rounded-md sm:rounded-full transition-all duration-300 transform hover:-translate-y-0.5"
+              >
+                <svg
+                  className="w-5 h-5 text-red-700 group-hover:text-white transition-colors duration-300"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                  />
+                </svg>
+                <span>(863)-599-6735</span>
+              </Link>
+            </div>
           </motion.div>
 
           <motion.div
