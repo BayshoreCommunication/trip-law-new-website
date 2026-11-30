@@ -1,0 +1,2234 @@
+{
+  "results": [
+    {
+      "route": "asylum-lawyer-lakeland",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 45189,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 3412
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2837
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#0B1829] text-white overflow-hidden",
+          "h": 2774
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2692
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2647
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2465
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2356
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2268
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2177
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2163
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1864
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1796
+        }
+      ],
+      "imgCount": 16,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/asylum-lawyer-lakeland/asylum-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/asylum-lawyer-lakeland/asylum-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/asylum-lawyer-lakeland/asylum-lawyer-consultation-american-flags-office-bg.webp",
+        "http://localhost:3111/assets/seo-service/asylum-lawyer-lakeland/asylum-lawyer-hardam-tripathi-lakeland-consultation.webp",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "asylum-lawyer-lakeland",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 27980,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1915
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1816
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#0B1829] text-white overflow-hidden",
+          "h": 1547
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1539
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1415
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1405
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1371
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1367
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1367
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1305
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1191
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1190
+        }
+      ],
+      "imgCount": 16,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/asylum-lawyer-lakeland/asylum-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/asylum-lawyer-lakeland/asylum-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/asylum-lawyer-lakeland/asylum-lawyer-consultation-american-flags-office-bg.webp",
+        "http://localhost:3111/assets/seo-service/asylum-lawyer-lakeland/asylum-lawyer-hardam-tripathi-lakeland-consultation.webp",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "e2-visa-lawyer-florida",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 36400,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#091424] text-white overflow-hidden",
+          "h": 3707
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800",
+          "h": 3370
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800",
+          "h": 3206
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 3086
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2397
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#0B1829] text-white overflow-hidden",
+          "h": 2353
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2198
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2182
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2076
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1964
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1692
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1573
+        }
+      ],
+      "imgCount": 20,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "e2-visa-lawyer-florida",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 21263,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800",
+          "h": 2088
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800",
+          "h": 1796
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#091424] text-white overflow-hidden",
+          "h": 1774
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1704
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#0B1829] text-white overflow-hidden",
+          "h": 1416
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1320
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1134
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1124
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1089
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 922
+        }
+      ],
+      "imgCount": 20,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "eb1-visa-lawyer-florida",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 40727,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 4069
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 3675
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 3253
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2945
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2877
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2639
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2581
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2397
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2301
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2030
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1986
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1597
+        }
+      ],
+      "imgCount": 11,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "eb1-visa-lawyer-florida",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 23023,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1915
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1797
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1785
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1621
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1491
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1483
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1303
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1299
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1281
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1223
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1202
+        }
+      ],
+      "imgCount": 11,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "eb2-green-card-lawyer",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 38358,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 3533
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 3172
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2999
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2658
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2641
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2397
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2304
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 2302
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2235
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2003
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1950
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1849
+        }
+      ],
+      "imgCount": 11,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "eb2-green-card-lawyer",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 22474,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1953
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1629
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1579
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1561
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1425
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1413
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1347
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1244
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1187
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1179
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1176
+        }
+      ],
+      "imgCount": 11,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "eb3-visa-lawyer",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 37686,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 3701
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 3159
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 3047
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2829
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 2693
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2451
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2439
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2419
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1967
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1810
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1586
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1573
+        }
+      ],
+      "imgCount": 11,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "eb3-visa-lawyer",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 22192,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1835
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1781
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1769
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1693
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1553
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1542
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1421
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1316
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1251
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1127
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 983
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 963
+        }
+      ],
+      "imgCount": 11,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "h1b-visa-lawyer",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 38719,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 4250
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 3379
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2786
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2322
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2222
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 2167
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1913
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1730
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1594
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1561
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1524
+        },
+        {
+          "tag": "footer",
+          "cls": "bg-[#1B2639]",
+          "h": 1451
+        }
+      ],
+      "imgCount": 17,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/h1b-visa-lawyer/h1b-visa-petition-lca-form-i129-documents-checklist-fl.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/h1b-visa-lawyer/h1b-visa-strategy-call-american-flag-legal-office-bg.webp",
+        "http://localhost:3111/assets/seo-service/h1b-visa-lawyer/h1b-visa-lawyer-hardam-tripathi-legal-consultation-fl.webp",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "h1b-visa-lawyer",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 24951,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2202
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1663
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1563
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1495
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1266
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1207
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1182
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1171
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1139
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1096
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1093
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1058
+        }
+      ],
+      "imgCount": 17,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/h1b-visa-lawyer/h1b-visa-petition-lca-form-i129-documents-checklist-fl.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/h1b-visa-lawyer/h1b-visa-strategy-call-american-flag-legal-office-bg.webp",
+        "http://localhost:3111/assets/seo-service/h1b-visa-lawyer/h1b-visa-lawyer-hardam-tripathi-legal-consultation-fl.webp",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "immigration-lawyer-for-citizenship-lakeland",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 51566,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800",
+          "h": 7122
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 5212
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800",
+          "h": 4427
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 4283
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 3697
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 3648
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2715
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2702
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2622
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2397
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800",
+          "h": 2313
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-white text-slate-800",
+          "h": 2096
+        }
+      ],
+      "imgCount": 27,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-3.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-4.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "immigration-lawyer-for-citizenship-lakeland",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 29114,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800",
+          "h": 4292
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2628
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2497
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800",
+          "h": 2238
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2116
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1856
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1536
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800",
+          "h": 1476
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1445
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1366
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1253
+        }
+      ],
+      "imgCount": 27,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-3.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-4.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "immigration-lawyer-for-l1-visa",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 40998,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 3745
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 3154
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 3017
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2905
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2888
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2787
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2732
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2529
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2439
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2432
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2422
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1780
+        }
+      ],
+      "imgCount": 11,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "immigration-lawyer-for-l1-visa",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 23711,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2079
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1741
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1713
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1697
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1661
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1568
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1491
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1421
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1367
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1316
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1303
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1257
+        }
+      ],
+      "imgCount": 11,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "immigration-lawyer-for-marriage-based-green-card",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 41967,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800",
+          "h": 6560
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800",
+          "h": 4606
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 4251
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 3433
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 3119
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2397
+        },
+        {
+          "tag": "section",
+          "cls": "w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2275
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2134
+        },
+        {
+          "tag": "section",
+          "cls": "w-full py-16 lg:py-24 bg-white text-slate-800 overflow-hidden",
+          "h": 1913
+        },
+        {
+          "tag": "section",
+          "cls": "w-full py-16 lg:py-24 bg-white text-slate-800 overflow-hidden",
+          "h": 1757
+        },
+        {
+          "tag": "section",
+          "cls": "w-full py-16 lg:py-24 bg-white text-slate-800 overflow-hidden",
+          "h": 1754
+        },
+        {
+          "tag": "section",
+          "cls": "w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1690
+        }
+      ],
+      "imgCount": 17,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-3.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "immigration-lawyer-for-marriage-based-green-card",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 24435,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800",
+          "h": 4004
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800",
+          "h": 2546
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2362
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1540
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1434
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1282
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1238
+        },
+        {
+          "tag": "section",
+          "cls": "w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1122
+        },
+        {
+          "tag": "section",
+          "cls": "w-full py-16 lg:py-24 bg-white text-slate-800 overflow-hidden",
+          "h": 1082
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1024
+        },
+        {
+          "tag": "section",
+          "cls": "w-full py-16 lg:py-24 bg-white text-slate-800 overflow-hidden",
+          "h": 992
+        }
+      ],
+      "imgCount": 17,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-3.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "immigration-lawyer-for-o1-visa",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 35349,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 3268
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2971
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2933
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2547
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2423
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2069
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2043
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1954
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1951
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1934
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1846
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1742
+        }
+      ],
+      "imgCount": 11,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "immigration-lawyer-for-o1-visa",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 21233,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1837
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1809
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1587
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1421
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1259
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1254
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1202
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1151
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1103
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1091
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1083
+        }
+      ],
+      "imgCount": 11,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "immigration-lawyer-lakeland-fl",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 35932,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800",
+          "h": 4856
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800",
+          "h": 3295
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#0B1829] text-white overflow-hidden",
+          "h": 2476
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2397
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2333
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2293
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2184
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2009
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2002
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1943
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#091424] text-white overflow-hidden",
+          "h": 1848
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1610
+        }
+      ],
+      "imgCount": 20,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "immigration-lawyer-lakeland-fl",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 21248,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800",
+          "h": 3004
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800",
+          "h": 1784
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#0B1829] text-white overflow-hidden",
+          "h": 1316
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1308
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1222
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1161
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#091424] text-white overflow-hidden",
+          "h": 1148
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1140
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1106
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 978
+        }
+      ],
+      "imgCount": 20,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "lakeland-dui-defense-lawyer",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 37833,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800",
+          "h": 4782
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800",
+          "h": 3369
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#091424] text-white overflow-hidden",
+          "h": 3290
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#0B1829] text-white overflow-hidden",
+          "h": 2642
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2586
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2536
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2397
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 2205
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1922
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1876
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1866
+        },
+        {
+          "tag": "footer",
+          "cls": "bg-[#1B2639]",
+          "h": 1451
+        }
+      ],
+      "imgCount": 20,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "lakeland-dui-defense-lawyer",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 22549,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800",
+          "h": 2888
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#091424] text-white overflow-hidden",
+          "h": 1990
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800",
+          "h": 1748
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#0B1829] text-white overflow-hidden",
+          "h": 1552
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1416
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1312
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1288
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1232
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1157
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 1154
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden",
+          "h": 914
+        }
+      ],
+      "imgCount": 20,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/seo-service/trip-law.jpeg",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "t-visa-lawyer",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 34640,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 4354
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2863
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2757
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2654
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 2475
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2276
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2207
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1504
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1470
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1452
+        },
+        {
+          "tag": "footer",
+          "cls": "bg-[#1B2639]",
+          "h": 1451
+        },
+        {
+          "tag": "section",
+          "cls": "undefined undefined mx-auto flex justify-center items-center w-full ",
+          "h": 1451
+        }
+      ],
+      "imgCount": 15,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/t-visa-lawyer/t-visa-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/t-visa-lawyer/t-visa-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/t-visa-lawyer/t-visa-lawyer-consultation-american-flags-office-bg.webp",
+        "http://localhost:3111/assets/seo-service/t-visa-lawyer/t-visa-lawyer-hardam-tripathi-confidential-counsel.webp",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "t-visa-lawyer",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 20805,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2229
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1409
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1371
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1371
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1367
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1363
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1327
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 984
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 939
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 880
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 854
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center ",
+          "h": 820
+        }
+      ],
+      "imgCount": 15,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/seo-service/t-visa-lawyer/t-visa-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/t-visa-lawyer/t-visa-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/t-visa-lawyer/t-visa-lawyer-consultation-american-flags-office-bg.webp",
+        "http://localhost:3111/assets/seo-service/t-visa-lawyer/t-visa-lawyer-hardam-tripathi-confidential-counsel.webp",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "u-visa-immigration-lawyer",
+      "viewport": "mobile-412",
+      "httpStatus": 200,
+      "scrollHeight": 36887,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 3898
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 3184
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 2729
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 2194
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 2152
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 2104
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 2039
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1959
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1929
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1809
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1546
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1469
+        }
+      ],
+      "imgCount": 15,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/u-visa-immigration-lawyer/u-visa-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/seo-service/u-visa-immigration-lawyer/u-visa-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/u-visa-immigration-lawyer/u-visa-lawyer-consultation-room-american-flags-office.webp",
+        "http://localhost:3111/assets/seo-service/u-visa-immigration-lawyer/u-visa-lawyer-hardam-tripathi-legal-consultation-fl.webp",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    },
+    {
+      "route": "u-visa-immigration-lawyer",
+      "viewport": "desktop-1366",
+      "httpStatus": 200,
+      "scrollHeight": 22576,
+      "sections": [
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 2187
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#040B17] text-white overflow-hidden",
+          "h": 1443
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden",
+          "h": 1419
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1395
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1295
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1243
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1124
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1089
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1081
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden",
+          "h": 1041
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden",
+          "h": 1039
+        },
+        {
+          "tag": "section",
+          "cls": "relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden",
+          "h": 1037
+        }
+      ],
+      "imgCount": 15,
+      "brokenImgs": [
+        "http://localhost:3111/assets/site-logo/trip-law-logo.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/u-visa-immigration-lawyer/u-visa-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/seo-service/u-visa-immigration-lawyer/u-visa-evidence-checklist-courthouse-gavel-backdrop.webp",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/home/Consultation.png",
+        "http://localhost:3111/assets/seo-service/u-visa-immigration-lawyer/u-visa-lawyer-consultation-room-american-flags-office.webp",
+        "http://localhost:3111/assets/seo-service/u-visa-immigration-lawyer/u-visa-lawyer-hardam-tripathi-legal-consultation-fl.webp",
+        "http://localhost:3111/assets/site-logo/footer-logo.png"
+      ]
+    }
+  ],
+  "failedRequests": []
+}

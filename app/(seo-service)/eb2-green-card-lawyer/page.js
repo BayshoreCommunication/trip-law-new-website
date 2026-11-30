@@ -38,12 +38,12 @@ export const metadata = {
 
 export default function Eb2GreenCardLawyerPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-[600px] md:min-h-[720px] bg-white">
       <HeroSection
         locationTitle="EB2 GREEN CARD LAWYER"
         mainHeading="EB2 Green Card Lawyer, Guidance for U.S. Green Card Journey"
         description="Three roads lead to an EB-2 green card. An advanced degree. Exceptional ability in the sciences, arts, or business, or a National Interest Waiver, built around work that genuinely matters to the country. Pick the wrong one and you lose months, sometimes longer. An experienced EB2 Green Card Lawyer at TripLaw looks at your background first, tells you honestly which route fits, and then carries the petition from that first filing to the final decision."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
         consultationLink="/appointment"
         eligibilityLink="tel:(863)-599-6735"
         experienceYears={15}
@@ -52,14 +52,14 @@ export default function Eb2GreenCardLawyerPage() {
       <EligibilitySection
         title="Ready to Apply for an EB-2 Green Card? Check Your Eligibility First"
         description="Before applying, confirm that your education and professional experience meet the requirements for an EB-2 Green Card."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.webp"
       />
 
       <PathwaysSection
         tagline="EB-2 GREEN CARD PATHWAYS"
         title="Special Paths to an EB-2 Green Card for Qualified Professionals"
         subtitle1="EB-2 eligibility can be established through different pathways, depending on your qualifications and the requirements of the position."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.webp"
       />
 
       <DocumentsSection
@@ -67,7 +67,7 @@ export default function Eb2GreenCardLawyerPage() {
         titlePrefix="Documents Needed for an "
         titleHighlight="EB-2 Green Card Application"
         description="Before you begin filing for an EB-2 Green Card, collect the following supporting documents:"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.webp"
       />
 
       <HighRiskCasesSection
@@ -80,7 +80,7 @@ export default function Eb2GreenCardLawyerPage() {
         badgeText="EB-2 RISKS & DELAYS"
         title="Why EB-2 Green Card Applications Get Denied or Delayed Without an Immigration Lawyer"
         description="Some denials happen due to specific problems that an experienced EB-2 attorney would have flagged before the petition ever reached USCIS."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp"
       />
 
       <ProcessTimelineSection
@@ -157,7 +157,7 @@ export default function Eb2GreenCardLawyerPage() {
         rightImage="/assets/seo-service/trip-law.jpeg"
         rightImageAlt="Start Your EB-2 Green Card Case With TripLaw Today"
         rightImageTitle="Start Your EB-2 Green Card Application Today"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.webp"
       />
 
       <FaqSection
@@ -165,11 +165,11 @@ export default function Eb2GreenCardLawyerPage() {
         title="EB-2 Green Card Lawyer Frequently Asked Questions"
         description="Answers to common questions about the EB-2 green card and National Interest Waiver process."
         consultationLink="/appointment"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
         passportImage="/assets/seo-service/trip-law.jpeg"
         passportImageAlt="EB-2 Green Card Lawyer Answering Questions"
         passportImageTitle="EB-2 Green Card & NIW FAQ Legal Guidance"
-        ctaBgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.png"
+        ctaBgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.webp"
       />
     </main>
   );

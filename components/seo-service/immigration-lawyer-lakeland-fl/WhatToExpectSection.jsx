@@ -45,10 +45,10 @@ const WhatToExpectSection = ({
   steps = defaultSteps,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FCFDFE] text-slate-800 overflow-hidden">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center mb-16 lg:mb-20">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center mb-10 lg:mb-12">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -69,7 +69,7 @@ const WhatToExpectSection = ({
 
             <div className="h-[3px] w-16 bg-red-700 rounded-full mb-6" />
 
-            <p className="text-slate-600 text-base sm:text-lg font-normal leading-relaxed mb-8">
+            <p className="text-slate-600 text-base sm:text-lg font-normal leading-relaxed mb-6">
               {description}
             </p>
 

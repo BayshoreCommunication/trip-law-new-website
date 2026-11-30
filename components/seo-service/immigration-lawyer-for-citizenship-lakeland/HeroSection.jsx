@@ -43,7 +43,7 @@ const HeroSection = ({
   locationTitle = 'IMMIGRATION LAWYER FOR CITIZENSHIP IN LAKELAND',
   mainHeading = 'Immigration Lawyer for Citizenship in Lakeland — Apply Right & Become a U.S. Citizen',
   description = 'Are you sure your citizenship application will not be denied? Most Florida applicants discover application issues at their USCIS interview. Our immigration lawyer for citizenship lakeland at Trip Law guides applicants from application decision to final oath taking ceremony. We review your full immigration and legal history before the officer does. We make sure a single issue cannot cause your citizenship case denial.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp',
   consultationLink = '/appointment',
   consultationText = 'SCHEDULE CONSULTATION',
   eligibilityLink = 'tel:(863)-599-6735',
@@ -51,7 +51,7 @@ const HeroSection = ({
   experienceYears = 15,
 }) => {
   return (
-    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-16 lg:py-28 mt-[70px]">
+    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-8 lg:py-16 mt-[70px]">
       {/* Background Image using Next.js Image */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -69,7 +69,7 @@ const HeroSection = ({
 
       {/* Expanded Container Width to match project wide layout */}
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           {/* Left Column: Heading, Subtitle & Action Buttons */}
           <motion.div
@@ -92,7 +92,7 @@ const HeroSection = ({
             </h1>
 
             {/* Paragraph / Body Text */}
-            <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-10">
+            <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-6">
               {description}
             </p>
 

@@ -11,7 +11,7 @@ const LicensedAttorneySection = ({
   description = 'Some firms hand E2 cases to paralegals and case managers after the first call. Trip Law keeps a licensed attorney on your file from intake through approval. That attorney reviews your business plan, your source of funds, and your interview prep in person. You\'re not a filing moving through a template on autopilot. As an e2 visa Lawyer florida, we flag the details officers question first before they become a problem.',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-20 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-12 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

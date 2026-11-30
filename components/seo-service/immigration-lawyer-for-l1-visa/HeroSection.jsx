@@ -42,7 +42,7 @@ const HeroSection = ({
   locationTitle = 'IMMIGRATION LAWYER FOR L1 VISA IN FLORIDA',
   mainHeading = 'Immigration Lawyer for L1 Visa in Florida — Obtain Your Intracompany Transferee Visa Faster',
   description = 'For Florida businesses, delays and denials in L1 intracompany visas can cost crucial opportunities. Without a skilled immigration lawyer for l1 visa, companies may overlook subtle requirements. At Trip Law, P.A, our team brings more than a decade of combined experience in immigration law to help Florida businesses with their work visa applications. We work with Polk County employers moving executives and specialists into Florida fast. With strong record of successful cases, you can rely on our team for careful guidance toward full immigration compliance without unnecessary delays.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp',
   consultationLink = '/appointment',
   consultationText = 'SCHEDULE CONSULTATION',
   eligibilityLink = 'tel:(863)-599-6735',
@@ -50,7 +50,7 @@ const HeroSection = ({
   experienceYears = 15,
 }) => {
   return (
-    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-16 lg:py-28 mt-[70px]">
+    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-8 lg:py-16 mt-[70px]">
       <div className="absolute inset-0 z-0">
         <Image
           src={bgImage}
@@ -65,7 +65,7 @@ const HeroSection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -84,7 +84,7 @@ const HeroSection = ({
               {mainHeading}
             </h1>
 
-            <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-10">
+            <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-6">
               {description}
             </p>
 

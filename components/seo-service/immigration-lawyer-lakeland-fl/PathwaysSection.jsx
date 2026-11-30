@@ -46,11 +46,11 @@ const PathwaysSection = ({
   tagline = 'IMMIGRATION SERVICES',
   title = 'Immigration Services We Provide for Lakeland Clients',
   subtitle = 'Trip Law covers the immigration matters Lakeland families, workers, and employers actually bring through our door. One attorney from the immigration lawyer lakeland fl stays with each case from the first meeting to the last decision, rather than passing it between staff along the way.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.webp',
   pathways = defaultPathways,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={bgImage}
@@ -69,7 +69,7 @@ const PathwaysSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-12 sm:mb-16"
+          className="flex flex-col items-center text-center mb-8 sm:mb-10"
         >
           <div className="flex items-center justify-center gap-3 mb-3">
             <div className="h-[2px] w-12 sm:w-16 bg-red-700 rounded-full" />

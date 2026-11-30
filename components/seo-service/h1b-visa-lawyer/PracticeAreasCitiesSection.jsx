@@ -16,7 +16,7 @@ const employmentCategories = [
 
 const PracticeAreasCitiesSection = () => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         {/* Part 1: Other Employment Visa Categories We Handle */}
         <motion.div
@@ -24,9 +24,9 @@ const PracticeAreasCitiesSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
-          className="mb-16 sm:mb-20"
+          className="mb-10 sm:mb-12"
         >
-          <div className="flex flex-col items-center text-center mb-10 sm:mb-12">
+          <div className="flex flex-col items-center text-center mb-6 sm:mb-8">
             <h2 className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B1829] tracking-tight max-w-4xl leading-[1.2] mb-4 ${bitter.className}`}>
               Other Employment Visa Categories We Handle
             </h2>
@@ -61,7 +61,7 @@ const PracticeAreasCitiesSection = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
-            className="flex flex-col items-center text-center mb-10 sm:mb-12"
+            className="flex flex-col items-center text-center mb-6 sm:mb-8"
           >
             <h2 className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B1829] tracking-tight leading-[1.2] mb-4 ${bitter.className}`}>
               Our Office Location
@@ -69,7 +69,7 @@ const PracticeAreasCitiesSection = () => {
             <div className="h-[3px] w-20 bg-red-700 rounded-full" />
           </motion.div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
             {/* Left Column: Google Maps Embed Iframe (7 cols) */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -103,7 +103,7 @@ const PracticeAreasCitiesSection = () => {
                 Lakeland Main Office
               </h3>
 
-              <div className="space-y-6 text-sm sm:text-base text-slate-200">
+              <div className="space-y-4 text-sm sm:text-base text-slate-200">
                 <div className="flex items-start gap-4">
                   <div className="w-10 h-10 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-red-400 flex-shrink-0">
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">

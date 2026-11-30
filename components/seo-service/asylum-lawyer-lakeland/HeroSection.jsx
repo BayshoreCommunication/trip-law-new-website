@@ -44,7 +44,7 @@ const HeroSection = ({ experienceYears = 15 }) => {
   const { heroBg } = ASYLUM_IMAGE_METADATA;
 
   return (
-    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-16 lg:py-28 mt-[70px]">
+    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-8 lg:py-16 mt-[70px]">
       <div className="absolute inset-0 z-0">
         <Image
           src={heroBg.src}
@@ -61,7 +61,7 @@ const HeroSection = ({ experienceYears = 15 }) => {
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -83,7 +83,7 @@ const HeroSection = ({ experienceYears = 15 }) => {
             </p>
 
             {/* CTA Action Buttons using Primary red-700 Color */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-6 w-full sm:w-auto mt-10">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-6 w-full sm:w-auto mt-6">
               {/* Primary Consultation Button - red-700 */}
               <Link
                 href="/appointment"

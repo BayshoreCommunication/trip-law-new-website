@@ -43,7 +43,7 @@ const HeroSection = ({
   locationTitle = 'IMMIGRATION LAWYER LAKELAND FL',
   mainHeading = 'Immigration Lawyer Lakeland FL, Reliable Legal Guidance for Your U.S. Immigration Needs',
   description = "An immigration case can go sideways over something that sounds small from the outside. A form filed on an old edition. A birth certificate translation that was never certified. A date which does not quite correspond to that of a form three years earlier. It doesn't sound too small if you are the one waiting to receive the answer that could mean a job, family, or whether or not you can remain in this country at all. Trip Law was built around that reality. As an immigration lawyer lakeland fl families call when they need a case handled correctly the first time, we sit down with each client, go through their history in detail, and stay on the file from the opening review to the final USCIS decision.",
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp',
   consultationLink = '/appointment',
   consultationText = 'SCHEDULE CONSULTATION',
   eligibilityLink = 'tel:(863)-599-6735',
@@ -51,7 +51,7 @@ const HeroSection = ({
   experienceYears = 15,
 }) => {
   return (
-    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-16 lg:py-28 mt-[70px]">
+    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-8 lg:py-16 mt-[70px]">
       {/* Background Image using Next.js Image */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -69,7 +69,7 @@ const HeroSection = ({
 
       {/* Expanded Container Width to match project wide layout */}
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           {/* Left Column: Heading, Subtitle & Action Buttons */}
           <motion.div
@@ -92,7 +92,7 @@ const HeroSection = ({
             </h1>
 
             {/* Paragraph / Body Text */}
-            <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-10">
+            <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-6">
               {description}
             </p>
 

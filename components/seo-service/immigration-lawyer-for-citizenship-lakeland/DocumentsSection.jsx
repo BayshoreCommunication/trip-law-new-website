@@ -121,11 +121,11 @@ const DocumentsSection = ({
   bannerDescription = 'Every citizenship application is different. Our attorneys review your immigration history and help you prepare the exact documentation required before filing your Form N-400.',
   bannerButtonText = 'Schedule a Consultation',
   bannerButtonLink = '/appointment',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.webp',
   documents = defaultDocuments,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800">
+    <section className="relative w-full py-8 lg:py-14 bg-[#F8FAFC] text-slate-800">
       {/* Next.js Background Image */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
@@ -143,7 +143,7 @@ const DocumentsSection = ({
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         
         {/* Main Grid: Left Column Sticky Top & Right Column Scrollable Document Cards starting at same top alignment */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
           
           {/* Left Column Outer Wrapper (Sticky ONLY on desktop lg: screens) */}
           <div className="lg:col-span-5 lg:sticky lg:top-24 lg:self-start">
@@ -169,14 +169,14 @@ const DocumentsSection = ({
             </h2>
 
             {/* Section Description */}
-            <p className="text-slate-600 text-base sm:text-lg font-normal leading-relaxed mb-8">
+            <p className="text-slate-600 text-base sm:text-lg font-normal leading-relaxed mb-6">
               {description}
             </p>
 
             {/* Action CTA Button */}
             <Link
               href={buttonLink}
-              className="inline-flex items-center gap-3 px-8 py-4 bg-red-700 hover:bg-red-800 text-white font-bold text-sm sm:text-base tracking-wider uppercase rounded-full shadow-xl shadow-red-900/30 transition-all duration-300 transform hover:-translate-y-0.5 mb-8"
+              className="inline-flex items-center gap-3 px-8 py-4 bg-red-700 hover:bg-red-800 text-white font-bold text-sm sm:text-base tracking-wider uppercase rounded-full shadow-xl shadow-red-900/30 transition-all duration-300 transform hover:-translate-y-0.5 mb-6"
             >
               <span>{buttonText}</span>
               <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
@@ -252,7 +252,7 @@ const DocumentsSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="relative w-full mt-12 lg:mt-16 bg-[#081324] rounded-3xl p-6 sm:p-9 md:p-10 border border-slate-700/80 shadow-2xl shadow-black/50 overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6"
+          className="relative w-full mt-8 lg:mt-10 bg-[#081324] rounded-3xl p-6 sm:p-9 md:p-10 border border-slate-700/80 shadow-2xl shadow-black/50 overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6"
         >
           {/* Subtle background glow */}
           <div className="absolute right-0 bottom-0 w-80 h-80 bg-red-700/10 rounded-full blur-3xl pointer-events-none" />

@@ -70,15 +70,15 @@ const FaqSection = ({
   title = 'Florida E2 Visa Lawyer Frequently Asked Questions',
   description = 'Answers to common questions about the E2 treaty investor visa process.',
   consultationLink = '/appointment',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp',
   passportImage = '/assets/seo-service/trip-law.jpeg',
   passportImageAlt = 'Florida E2 Visa Attorney Answering Investor Residency FAQs',
   passportImageTitle = 'E-2 Investor Visa Frequently Asked Questions & Legal Guidance',
-  ctaBgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.png',
+  ctaBgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.webp',
   faqs = defaultFaqs,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FCFDFE] text-slate-800 overflow-hidden">
       {bgImage && (
         <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
           <Image
@@ -99,7 +99,7 @@ const FaqSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-start text-left mb-12 sm:mb-16"
+          className="flex flex-col items-start text-left mb-8 sm:mb-10"
         >
           <div className="text-red-700 mb-2">
             <svg className="w-8 h-8" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">

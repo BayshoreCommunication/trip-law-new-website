@@ -96,7 +96,7 @@ const defaultServices = [
     title: 'Citizenship & Naturalization',
     description: 'Become a U.S. citizen with confidence.',
     link: '/appointment',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-1.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-1.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" d="M19 21V10M5 21V10M3 10l9-7 9 7M4 21h16M9 21v-7a1 1 0 011-1h4a1 1 0 011 1v7" />
@@ -108,7 +108,7 @@ const defaultServices = [
     title: 'Family-Based Immigration',
     description: 'Bring your spouse, parents, children, or fiancé to the United States.',
     link: '/appointment',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-2.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-2.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -120,7 +120,7 @@ const defaultServices = [
     title: 'Green Cards',
     description: 'Employment, marriage, adjustment of status, and more.',
     link: '/appointment',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-3.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-3.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h3" />
@@ -132,7 +132,7 @@ const defaultServices = [
     title: 'Waivers & Appeals',
     description: 'Resolve prior denials and inadmissibility issues.',
     link: '/appointment',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-4.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-4.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -144,7 +144,7 @@ const defaultServices = [
     title: 'Removal Defense',
     description: 'Protect your ability to remain in the U.S.',
     link: '/appointment',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-5.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-5.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
@@ -156,7 +156,7 @@ const defaultServices = [
     title: 'Complex Immigration Cases',
     description: 'Legal strategies for criminal history, long absences, tax issues, and prior immigration violations.',
     link: '/appointment',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-6.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/service-6.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" d="M3 6l9-4 9 4M3 6v14a1 1 0 001 1h16a1 1 0 001-1V6M3 6l9 6 9-6M12 12v9" />
@@ -171,11 +171,11 @@ const ServicesSection = ({
   description = 'Whether you’re applying for citizenship, bringing family to the U.S., or resolving complex immigration issues, our attorneys provide strategic legal guidance at every step.',
   buttonText = 'Schedule Consultation',
   buttonLink = '/appointment',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.webp',
   services = defaultServices,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FCFDFE] text-slate-800">
       {/* Next.js Background Image */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
@@ -191,7 +191,7 @@ const ServicesSection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
           
           {/* Left Column Outer Wrapper (Desktop Sticky Top - Exactly like DocumentsSection) */}
           <div className="lg:col-span-5 lg:sticky lg:top-24 lg:self-start">
@@ -223,7 +223,7 @@ const ServicesSection = ({
               </div>
 
               {/* Description */}
-              <p className="text-slate-600 text-base sm:text-lg font-normal leading-relaxed mb-8 max-w-lg">
+              <p className="text-slate-600 text-base sm:text-lg font-normal leading-relaxed mb-6 max-w-lg">
                 {description}
               </p>
 

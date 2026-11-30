@@ -11,7 +11,7 @@ const DocumentsSection = ({
   titlePrefix = 'Which Documents You Need for a ',
   titleHighlight = 'EB3 Visa Application',
   description = 'Applying for EB 3 requires gathering very detailed documentation from both the employer and the worker.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.webp',
   documents = [
     {
       title: 'Prevailing Wage and Recruitment Records',
@@ -40,7 +40,7 @@ const DocumentsSection = ({
   ],
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#F8FAFC] text-slate-800 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={bgImage}
@@ -53,7 +53,7 @@ const DocumentsSection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-8 sm:mb-10">
           <span className="text-red-700 font-bold text-xs sm:text-sm tracking-widest uppercase mb-3">
             {tagline}
           </span>

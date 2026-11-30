@@ -101,14 +101,14 @@ const PathwaysSection = ({
   tagline = 'PATHWAYS TO PERMANENT RESIDENCY',
   title = 'Pathways to Permanent Residency for Marriage Based Green Card Applicants',
   subtitle = "Your filing process depends on where the foreign spouse lives and the sponsoring spouse's immigration status. Each pathway is distinct in circumstances and long term immigration goals.",
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.webp',
   pathways = defaultPathways,
 }) => {
   const firstRowCards = pathways.slice(0, 4);
   const secondRowCards = pathways.slice(4, 8);
 
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={bgImage}
@@ -127,7 +127,7 @@ const PathwaysSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-12 sm:mb-16"
+          className="flex flex-col items-center text-center mb-8 sm:mb-10"
         >
           <div className="flex items-center justify-center gap-3 mb-3">
             <div className="h-[2px] w-12 sm:w-16 bg-red-700 rounded-full" />

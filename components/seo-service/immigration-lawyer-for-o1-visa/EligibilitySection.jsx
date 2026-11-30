@@ -10,7 +10,7 @@ const EligibilitySection = ({
   title = 'Ready to Apply for an O-1 Visa? Check Your Eligibility First',
   subtitleBold = '',
   description = 'Your O-1 eligibility depends on whether your achievements and expertise meet the requirements for extraordinary ability or achievement.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.webp',
   cardTitle = 'Ready to Apply for an O-1 Visa?',
   cardSubtitle = 'Check Your Eligibility First',
   eligibilityListLeft = [
@@ -29,7 +29,7 @@ const EligibilitySection = ({
   ],
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#F8FAFC] text-slate-800 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={bgImage}
@@ -43,7 +43,7 @@ const EligibilitySection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           <motion.div
             initial={{ opacity: 0, x: -30 }}

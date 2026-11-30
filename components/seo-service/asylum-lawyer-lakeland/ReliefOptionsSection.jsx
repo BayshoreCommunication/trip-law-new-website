@@ -62,9 +62,9 @@ const assessmentBullets = [
 
 const ReliefOptionsSection = () => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#030914] text-white overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#030914] text-white overflow-hidden">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-8 sm:mb-10">
           <h2 className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-[1.2] mb-4 ${bitter.className}`}>
             Asylum vs. Withholding of Removal and Convention Against Torture Protection
           </h2>
@@ -74,7 +74,7 @@ const ReliefOptionsSection = () => {
           </p>
         </div>
 
-        <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-700/60 bg-[#091424] shadow-2xl mb-16">
+        <div className="hidden md:block overflow-x-auto rounded-2xl border border-slate-700/60 bg-[#091424] shadow-2xl mb-10">
           <table className="w-full text-left border-collapse min-w-[700px]">
             <thead>
               <tr className="border-b border-slate-700 bg-slate-900/80">
@@ -105,7 +105,7 @@ const ReliefOptionsSection = () => {
           </table>
         </div>
 
-        <div className="grid grid-cols-1 gap-4 md:hidden mb-12">
+        <div className="grid grid-cols-1 gap-4 md:hidden mb-8">
           {comparison.map((row, idx) => (
             <motion.div
               key={row.factor}
@@ -130,7 +130,7 @@ const ReliefOptionsSection = () => {
           transition={{ duration: 0.5 }}
           className="bg-gradient-to-br from-[#0c1a2e] to-[#081220] border border-slate-700/80 rounded-2xl p-6 sm:p-10 shadow-xl"
         >
-          <div className="max-w-3xl mb-8">
+          <div className="max-w-3xl mb-6">
             <h3 className={`text-2xl sm:text-3xl font-bold text-white mb-3 ${bitter.className}`}>
               How Our Immigration Attorney Assesses Possible Forms of Protection
             </h3>

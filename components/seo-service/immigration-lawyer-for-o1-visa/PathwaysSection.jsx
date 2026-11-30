@@ -10,7 +10,7 @@ const PathwaysSection = ({
   tagline = 'O-1 VISA PATHWAYS',
   title = 'Special Paths to an O-1 Visa for Extraordinary Ability Professionals',
   subtitle1 = 'Different O-1 cases follow different scripts. The category is broken down into two tracks by the U.S. Citizenship and Immigration Services (USCIS), O-1A and O-1B. The right track depends on the applicant’s professional history,field, and how the petition gets structured.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.webp',
   pathways = [
     {
       title: 'O-1A for Sciences, Education, Business, and Athletics',
@@ -43,7 +43,7 @@ const PathwaysSection = ({
   ],
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#061224] text-white overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={bgImage}
@@ -56,7 +56,7 @@ const PathwaysSection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-8 sm:mb-10">
           <span className="text-red-500 font-bold text-xs sm:text-sm tracking-widest uppercase mb-3">
             {tagline}
           </span>

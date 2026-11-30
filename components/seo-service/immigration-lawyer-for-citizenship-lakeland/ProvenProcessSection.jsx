@@ -106,12 +106,12 @@ const ProvenProcessSection = ({
   heroImage = '/assets/seo-service/trip-law.jpeg',
   heroImageAlt = 'Attorney Tripathy Seated at Desk Assisting Lakeland Citizenship Applicants',
   heroImageTitle = 'Attorney-Guided Citizenship Application Process in Lakeland FL',
-  ctaBgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png',
+  ctaBgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp',
   consultationLink = '/appointment',
   steps = defaultSteps,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-8 bg-[#FCFDFE] text-slate-800 overflow-hidden">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         
         {/* Section Top Header (Centered) */}
@@ -120,7 +120,7 @@ const ProvenProcessSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-14 sm:mb-16"
+          className="flex flex-col items-center text-center mb-10 sm:mb-10"
         >
           {/* Tagline Subtitle */}
           <div className="flex items-center gap-3 mb-2">
@@ -155,7 +155,7 @@ const ProvenProcessSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, ease: 'easeOut' }}
-          className="grid grid-cols-1 lg:grid-cols-12 gap-8 bg-gradient-to-br from-[#FFFDF9] via-[#FAF6EE] to-[#F5EFE0] rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl border border-[#EBE1CD] mb-16 sm:mb-24 items-center"
+          className="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-gradient-to-br from-[#FFFDF9] via-[#FAF6EE] to-[#F5EFE0] rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl border border-[#EBE1CD] mb-10 sm:mb-14 items-center"
         >
           {/* Left Column: Seated Attorney Photo */}
           <div className="lg:col-span-5 w-full h-[300px] sm:h-[360px] lg:h-[400px] rounded-2xl overflow-hidden relative shadow-lg border border-white">
@@ -221,7 +221,7 @@ const ProvenProcessSection = ({
         </motion.div>
 
         {/* 8 Connected Process Step Cards Grid (Logo + Bar + Dot) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6 relative pt-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-6 relative pt-8">
           {steps.map((step, idx) => {
             return (
               <motion.div
@@ -267,7 +267,7 @@ const ProvenProcessSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, ease: 'easeOut' }}
-          className="mt-20 sm:mt-24 w-full bg-[#0B1829] text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden text-center border border-slate-700"
+          className="mt-12 sm:mt-14 w-full bg-[#0B1829] text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden text-center border border-slate-700"
         >
           {/* Next.js Background Image with Overlay */}
           {ctaBgImage && (
@@ -302,12 +302,12 @@ const ProvenProcessSection = ({
           </h3>
 
           {/* Subtitle - Bright Crisp Text */}
-          <p className="relative z-10 text-white/90 sm:text-xl text-base mb-8 max-w-xl mx-auto font-normal leading-relaxed drop-shadow-sm">
+          <p className="relative z-10 text-white/90 sm:text-xl text-base mb-6 max-w-xl mx-auto font-normal leading-relaxed drop-shadow-sm">
             One attorney. One strategy. One clear process.
           </p>
 
           {/* CTA Button */}
-          <div className="mb-10 relative z-10">
+          <div className="mb-6 relative z-10">
             <Link
               href={consultationLink}
               className="inline-flex items-center gap-3 px-9 py-4 bg-red-700 hover:bg-red-800 text-white font-bold text-sm sm:text-base tracking-wider uppercase rounded-full shadow-xl shadow-red-900/40 transition-all duration-300 transform hover:-translate-y-0.5"

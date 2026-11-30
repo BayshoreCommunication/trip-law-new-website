@@ -38,7 +38,7 @@ export const metadata = {
 
 export default function ImmigrationLawyerLakelandFlPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-[600px] md:min-h-[720px] bg-white">
       <HeroSection />
       <EligibilitySection />
       <PathwaysSection />

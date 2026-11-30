@@ -38,12 +38,12 @@ export const metadata = {
 
 export default function Eb3VisaLawyerPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-[600px] md:min-h-[720px] bg-white">
       <HeroSection
         locationTitle="EB3 VISA LAWYER IN FLORIDA"
         mainHeading="EB3 Visa Lawyer in Florida — Turn a Job Offer Into a Green Card"
         description="A job offer from a U.S. employer can lead to permanent residency yet work visa process is complex. Without specialized immigration lawyer, minor administrative errors cause immediate rejections of labor certification petitions. Foreign workers may lose lawful status due to minor filing errors by employers. Our eb3 visa lawyer Hardam Tripathi help both foreign workers and employers avoid these errors. We handle your PERM labor certification, I 140 petition and immigrant interview preparation. Our immigration lawyer leverages extensive government legal experience to guide applicants through filing steps."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
         consultationLink="/appointment"
         eligibilityLink="tel:(863)-599-6735"
         experienceYears={15}
@@ -52,14 +52,14 @@ export default function Eb3VisaLawyerPage() {
       <EligibilitySection
         title="Ready to Apply for an EB3 Visa? Check Your Eligibility First"
         description="Does your EB3 application meet every requirement before you take the next step? The EB3 category covers three types of workers. Each one has different rules for experience, education and wait times. Getting this wrong at start can cost you a year or more in delays. Our eb3 visa lawyer in Florida at Trip Law help you review your job offer, qualifications and employer requirements before petitioning."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.webp"
       />
 
       <PathwaysSection
         tagline="EB-3 VISA PATHWAYS"
         title="Pathways to EB 3 Visa"
         subtitle1="There are several EB 3 pathways based on your occupation and location. Attorney Trip Vien reviews your background against each pathway and recommends strategy according to it."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.webp"
       />
 
       <DocumentsSection
@@ -67,7 +67,7 @@ export default function Eb3VisaLawyerPage() {
         titlePrefix="Which Documents You Need for a "
         titleHighlight="EB3 Visa Application"
         description="Applying for EB 3 requires gathering very detailed documentation from both the employer and the worker."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.webp"
       />
 
       <HighRiskCasesSection
@@ -80,7 +80,7 @@ export default function Eb3VisaLawyerPage() {
         badgeText="EB-3 RISKS & DELAYS"
         title="Common Reason EB3 Visa Applicants Get Denied or Delayed Without Immigration Lawyer"
         description="Most EB3 problems trace back to preventable mistakes made during filing. Here are errors we see most often in cases when they arrive at our office after a denial."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp"
       />
 
       <ProcessTimelineSection
@@ -152,7 +152,7 @@ export default function Eb3VisaLawyerPage() {
         rightImage="/assets/seo-service/trip-law.jpeg"
         rightImageAlt="Start Your EB3 Process With Trip Law Today"
         rightImageTitle="Start Your EB3 Visa Application Today"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.webp"
       />
 
       <FaqSection
@@ -160,7 +160,7 @@ export default function Eb3VisaLawyerPage() {
         title="Frequently Asked Questions From EB3 Visa Immigrants"
         description="Answers to common questions about EB-3 skilled, professional, and unskilled green card petitions in Florida."
         consultationLink="/appointment"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
       />
     </main>
   );

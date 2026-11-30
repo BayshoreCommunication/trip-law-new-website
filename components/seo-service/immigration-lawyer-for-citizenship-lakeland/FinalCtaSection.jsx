@@ -18,10 +18,10 @@ const FinalCtaSection = ({
   rightImage = '/assets/seo-service/trip-law.jpeg',
   rightImageAlt = 'Apply for U.S. Citizenship with Lakeland Immigration Lawyer Trip Law',
   rightImageTitle = 'Start Your U.S. Citizenship Naturalization Application Today',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.webp',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FAF7F2] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FAF7F2] text-slate-800 overflow-hidden">
       
       {/* Next.js Full Section Background Image with Light Soft Overlay */}
       {bgImage && (
@@ -41,7 +41,7 @@ const FinalCtaSection = ({
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         
         {/* Main 2-Column Row */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center mb-10">
           
           {/* Left Column Text Content */}
           <motion.div
@@ -72,7 +72,7 @@ const FinalCtaSection = ({
             </h2>
 
             {/* Description */}
-            <p className="text-slate-700 text-base sm:text-lg lg:text-xl font-normal leading-relaxed mb-8 max-w-2xl">
+            <p className="text-slate-700 text-base sm:text-lg lg:text-xl font-normal leading-relaxed mb-6 max-w-2xl">
               {description}
             </p>
           </motion.div>

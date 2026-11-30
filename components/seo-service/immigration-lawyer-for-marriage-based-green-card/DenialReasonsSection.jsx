@@ -57,11 +57,11 @@ const defaultReasons = [
 const DenialReasonsSection = ({
   title = 'Common Reasons Marriage Based Green Card Applications Get Denied or Delayed',
   description = 'Marriage based green card cases rarely fail due to one big error. Most delays happen either due to paperwork errors or conflicting information. Hiring immigration attorney early can prevent these common mistakes from happening in green card process.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp',
   reasons = defaultReasons,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={bgImage}
@@ -79,7 +79,7 @@ const DenialReasonsSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-12 sm:mb-16"
+          className="flex flex-col items-center text-center mb-8 sm:mb-10"
         >
           <h2 className={`text-3xl sm:text-4xl md:text-5xl font-bold text-[#0B1829] tracking-tight mb-4 ${bitter.className}`}>
             {title}

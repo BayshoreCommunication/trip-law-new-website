@@ -10,7 +10,7 @@ const LicensedAttorneySection = ({
   description = 'We believe every couple deserves direct access to a licensed immigration attorney. Our law firm never hands your important file over to unsupervised paralegals. A dedicated immigration lawyer for marriage based green card personally reviews your evidence to ensure total legal compliance. This high level of personal attention sets Trip Law apart from competing firms. Our attorneys represent clients in family immigration matters across Florida and nationwide under federal jurisdiction. We stand by your side through every step of this complex journey.',
 }) => {
   return (
-    <section className="w-full py-16 lg:py-24 bg-[#091424] text-white overflow-hidden">
+    <section className="w-full py-8 lg:py-14 bg-[#091424] text-white overflow-hidden">
       <div className="w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

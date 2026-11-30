@@ -87,11 +87,11 @@ const InterviewPrepSection = ({
   steps = defaultSteps,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         
         {/* Section Top Header */}
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8 mb-16 lg:mb-20">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-10 lg:mb-12">
           <div className="max-w-3xl flex flex-col items-start text-left">
             <div className="flex items-center gap-2 mb-3">
               <span className="text-red-700 font-bold text-xs sm:text-sm tracking-widest uppercase">
@@ -112,7 +112,7 @@ const InterviewPrepSection = ({
         </div>
 
         {/* 6 Alternating Zig-Zag Preparation Steps */}
-        <div className="flex flex-col gap-10 lg:gap-14">
+        <div className="flex flex-col gap-6 lg:gap-10">
           {steps.map((step, idx) => {
             const isLeft = step.isImageLeft;
 
@@ -123,7 +123,7 @@ const InterviewPrepSection = ({
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.05, ease: 'easeOut' }}
-                className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
+                className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center"
               >
                 {/* Graphic Card Block */}
                 <div

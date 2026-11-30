@@ -214,7 +214,7 @@ export default function TVisaLawyerPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(tVisaSchema) }}
       />
-      <main className="min-h-screen bg-white">
+      <main className="min-h-[600px] md:min-h-[720px] bg-white">
         <HeroSection />
         <EligibilitySection />
         <PathwaysSection />

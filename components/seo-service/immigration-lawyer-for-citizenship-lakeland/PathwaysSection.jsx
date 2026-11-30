@@ -100,14 +100,14 @@ const PathwaysSection = ({
   title = 'Special Paths to U.S. Citizenship for Lakeland, FL Applicants',
   subtitle1 = 'Federal law includes several paths and Lakeland applicants sometimes qualify for a shorter or entirely different citizenship process.',
   subtitle2 = '',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.webp',
   pathways = defaultPathways,
 }) => {
   const firstRowCards = pathways.slice(0, 4);
   const secondRowCards = pathways.slice(4, 7);
 
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       {/* Next.js Background Image */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
@@ -130,7 +130,7 @@ const PathwaysSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-12 sm:mb-16"
+          className="flex flex-col items-center text-center mb-8 sm:mb-10"
         >
           {/* Subtitle / Tagline with Star Accent */}
           <div className="flex items-center justify-center gap-3 mb-3">

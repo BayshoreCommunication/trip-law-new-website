@@ -12,11 +12,11 @@ const FaqSection = ({
   title = 'EB-2 Green Card Lawyer Frequently Asked Questions',
   description = 'Answers to common questions about the EB-2 green card and National Interest Waiver process.',
   consultationLink = '/appointment',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp',
   passportImage = '/assets/seo-service/trip-law.jpeg',
   passportImageAlt = 'EB-2 Green Card Lawyer Answering Questions',
   passportImageTitle = 'EB-2 Green Card & NIW FAQ Legal Guidance',
-  ctaBgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.png',
+  ctaBgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.webp',
   faqs = [
     {
       q: 'Can I Apply for an EB-2 Green Card Without a Job Offer?',
@@ -39,7 +39,7 @@ const FaqSection = ({
   };
 
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#061224] text-white overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
@@ -54,7 +54,7 @@ const FaqSection = ({
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         {/* Section Header */}
-        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-8 sm:mb-10">
           <span className="text-red-500 font-bold text-xs sm:text-sm tracking-widest uppercase mb-3">
             {tagline}
           </span>
@@ -68,7 +68,7 @@ const FaqSection = ({
         </div>
 
         {/* FAQ Accordion List */}
-        <div className="max-w-4xl mx-auto flex flex-col gap-4 mb-16">
+        <div className="max-w-4xl mx-auto flex flex-col gap-4 mb-10">
           {faqs.map((faq, idx) => {
             const isOpen = openIdx === idx;
             return (
@@ -113,7 +113,7 @@ const FaqSection = ({
           <h3 className={`text-2xl sm:text-3xl font-bold text-white mb-4 ${bitter.className}`}>
             Have Questions About Your EB-2 Green Card Eligibility?
           </h3>
-          <p className="text-slate-200 text-base sm:text-lg max-w-2xl mb-8">
+          <p className="text-slate-200 text-base sm:text-lg max-w-2xl mb-6">
             Talk directly with Attorney Hardam Tripathi to evaluate your EB-2 or National Interest Waiver qualifications.
           </p>
           <Link

@@ -43,7 +43,7 @@ const HeroSection = ({
   locationTitle = 'LAKELAND DUI DEFENSE LAWYER',
   mainHeading = 'Lakeland DUI Defense Lawyer — Fight Your Charge Before It Costs You Your License',
   description = 'DUI arrest in Lakeland creates immediate legal and licensing problems. Florida considers the criminal case and license suspension as distinct issues with different procedures. Our lakeland dui defense lawyer at Trip Law helps clients understand every requirement, protect their rights and prepare for each stage ahead. An experienced dui defense lawyer in lakeland can identify legal issues early while preserving opportunities.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp',
   consultationLink = '/appointment',
   consultationText = 'SCHEDULE CONSULTATION',
   eligibilityLink = 'tel:(863)-599-6735',
@@ -51,7 +51,7 @@ const HeroSection = ({
   experienceYears = 15,
 }) => {
   return (
-    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-16 lg:py-28 mt-[70px]">
+    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-8 lg:py-16 mt-[70px]">
       {/* Background Image using Next.js Image */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -69,7 +69,7 @@ const HeroSection = ({
 
       {/* Expanded Container Width to match project wide layout */}
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           {/* Left Column: Heading, Subtitle & Action Buttons */}
           <motion.div
@@ -92,7 +92,7 @@ const HeroSection = ({
             </h1>
 
             {/* Paragraph / Body Text */}
-            <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-10">
+            <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-6">
               {description}
             </p>
 

@@ -80,14 +80,14 @@ export default function BenefitsSection({
   benefits = defaultBenefits,
 }) {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FAFBFD] text-slate-800">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-14 sm:mb-16"
+          className="flex flex-col items-center text-center mb-10 sm:mb-10"
         >
           <div className="flex items-center gap-3 mb-2">
             <div className="h-[2px] w-10 sm:w-14 bg-red-700/60 rounded-full" />
@@ -101,7 +101,7 @@ export default function BenefitsSection({
           </h2>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {benefits.map((item, idx) => (
             <motion.div
               key={idx}

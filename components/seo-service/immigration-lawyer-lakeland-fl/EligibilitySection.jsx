@@ -25,10 +25,10 @@ const EligibilitySection = ({
   cardSubtitle = 'Before submitting any petition to USCIS, confirm these core requirements:',
   eligibilityListLeft = defaultEligibilityLeft,
   eligibilityListRight = defaultEligibilityRight,
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.webp',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FCFDFE] text-slate-800 overflow-hidden">
       {bgImage && (
         <div className="absolute inset-0 pointer-events-none z-0">
           <Image
@@ -44,7 +44,7 @@ const EligibilitySection = ({
       )}
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -89,7 +89,7 @@ const EligibilitySection = ({
               <p className="text-red-700 font-semibold text-sm sm:text-base mb-3">
                 {cardSubtitle}
               </p>
-              <div className="h-[2px] w-14 bg-red-700 rounded-full mb-8" />
+              <div className="h-[2px] w-14 bg-red-700 rounded-full mb-6" />
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="flex flex-col gap-4">

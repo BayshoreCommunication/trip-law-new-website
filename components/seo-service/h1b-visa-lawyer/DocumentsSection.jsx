@@ -81,7 +81,7 @@ const DocumentsSection = () => {
   const { subtleWatermarkBg, documentsChecklist } = H1B_IMAGE_METADATA;
 
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#F8FAFC] text-slate-800 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={subtleWatermarkBg.src}
@@ -96,7 +96,7 @@ const DocumentsSection = () => {
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center mb-10">
           <div className="lg:col-span-7 flex flex-col items-start text-left">
             <h2 className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-[#0B1829] tracking-tight leading-[1.2] mb-4 ${bitter.className}`}>
               Documents Required for H1B Application
@@ -122,7 +122,7 @@ const DocumentsSection = () => {
         </div>
 
         {/* Employer Documents */}
-        <div className="mb-14">
+        <div className="mb-10">
           <h3 className={`text-xl sm:text-2xl md:text-3xl font-bold text-[#0B1829] mb-6 ${bitter.className}`}>
             Documents Employer Needs to Gather
           </h3>

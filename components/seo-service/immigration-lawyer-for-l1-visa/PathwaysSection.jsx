@@ -10,7 +10,7 @@ const PathwaysSection = ({
   tagline = 'L-1 VISA PATHWAYS',
   title = 'Pathways for L1 Visa Applicants',
   subtitle1 = 'Companies can use several L 1 pathways depending on the employee’s role and the corporate structure.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.webp',
   pathways = [
     {
       title: 'L1A Visa for Executives and Senior Managers',
@@ -39,7 +39,7 @@ const PathwaysSection = ({
   ],
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#061224] text-white overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={bgImage}
@@ -52,7 +52,7 @@ const PathwaysSection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-8 sm:mb-10">
           <span className="text-red-500 font-bold text-xs sm:text-sm tracking-widest uppercase mb-3">
             {tagline}
           </span>

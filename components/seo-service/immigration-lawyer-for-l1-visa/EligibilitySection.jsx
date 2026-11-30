@@ -10,7 +10,7 @@ const EligibilitySection = ({
   title = 'Ready to Apply for an L1 Visa? Check Your Eligibility First',
   subtitleBold = '',
   description = 'Are you sure your L1 visa application meets every USCIS eligibility requirement? Before starting your petition, you must verify that all core legal criteria are met. Both the foreign business and the domestic U.S. branch must satisfy strict federal rules. Your foreign employee also needs continuous qualifying employment experience within the last three years. Our experienced team evaluates your corporate structure to build a highly effective legal strategy.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.webp',
   cardTitle = 'Ready to Apply for an L1 Visa?',
   cardSubtitle = 'Check Your Eligibility First',
   eligibilityListLeft = [
@@ -24,7 +24,7 @@ const EligibilitySection = ({
   ],
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#F8FAFC] text-slate-800 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={bgImage}
@@ -38,7 +38,7 @@ const EligibilitySection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           <motion.div
             initial={{ opacity: 0, x: -30 }}

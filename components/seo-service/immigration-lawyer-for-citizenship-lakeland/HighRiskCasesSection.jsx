@@ -87,12 +87,12 @@ const HighRiskCasesSection = ({
   cases = defaultRiskCases,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-16 bg-[#FCFDFE] text-slate-800 overflow-hidden">
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         
         {/* Section Top Header (Left Title and Right Description aligned at top) */}
-        <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-8 mb-12 lg:mb-16">
+        <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6 mb-8 lg:mb-10">
           
           {/* Left Title & Tagline */}
           <div className="max-w-3xl flex flex-col items-start text-left">
@@ -185,7 +185,7 @@ const HighRiskCasesSection = ({
                   <div className="h-[2px] w-10 bg-red-700 rounded-full mb-4" />
 
                   {/* Card Description */}
-                  <p className="text-slate-600 text-sm sm:text-base font-normal leading-relaxed mb-8 flex-grow">
+                  <p className="text-slate-600 text-sm sm:text-base font-normal leading-relaxed mb-6 flex-grow">
                     {item.description}
                   </p>
 

@@ -12,7 +12,7 @@ const FinalCtaSection = () => {
   const { ctaOfficeBg, attorneyConsultation } = H1B_IMAGE_METADATA;
 
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FAF7F2] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FAF7F2] text-slate-800 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={ctaOfficeBg.src}
@@ -27,7 +27,7 @@ const FinalCtaSection = () => {
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -40,7 +40,7 @@ const FinalCtaSection = () => {
             </h2>
             <div className="h-[3px] w-20 bg-red-700 rounded-full mb-6" />
 
-            <p className="text-slate-700 text-base sm:text-lg md:text-xl leading-relaxed mb-8">
+            <p className="text-slate-700 text-base sm:text-lg md:text-xl leading-relaxed mb-6">
               Employers can schedule a strategy call to plan registration, wage levels and filing dates. Workers can request an eligibility assessment covering status, travel, family and green card options. Call (863) 599 6735 or use the form and we&apos;ll respond within 24 Hours.
             </p>
 

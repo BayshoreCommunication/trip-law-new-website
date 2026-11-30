@@ -259,7 +259,7 @@ export default function AsylumLawyerLakelandPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(asylumSchema) }}
       />
-      <main className="min-h-screen bg-white">
+      <main className="min-h-[600px] md:min-h-[720px] bg-white">
         <HeroSection />
         <EligibilitySection />
         <LegalAssistanceSection />

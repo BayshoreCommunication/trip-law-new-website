@@ -83,11 +83,11 @@ const DenialReasonsSection = ({
   badgeText = 'COMMON DUI DEFENSE ERRORS',
   title = 'Common Reasons Defendants Get Harsher Outcomes Without a Lakeland DUI Defense Lawyer',
   description = 'DUI cases often worsen as early chances vanish before evidence review and minor procedural errors can lead to long term consequences. DUI defense lawyer identifies deadlines, examines evidence and addresses legal issues.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp',
   reasons = defaultDenialReasons,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#091424] text-white overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#091424] text-white overflow-hidden">
       {bgImage && (
         <div className="absolute inset-0 pointer-events-none z-0">
           <Image
@@ -108,7 +108,7 @@ const DenialReasonsSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-14 sm:mb-16"
+          className="flex flex-col items-center text-center mb-10 sm:mb-10"
         >
           <div className="flex items-center gap-2 mb-3">
             <span className="text-red-500 font-bold text-xs sm:text-sm tracking-widest uppercase">

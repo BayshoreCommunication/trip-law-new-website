@@ -42,7 +42,7 @@ const HeroSection = ({
   locationTitle = 'IMMIGRATION LAWYER FOR O-1 VISA',
   mainHeading = 'Immigration Lawyer for O-1 Visa: Build a Strong Extraordinary Ability Petition',
   description = "The O-1 visa is for workers who have a great contribution in the sciences, education, business, athletics, arts, or motion picture and television industry. A well written resume isn't going to get a petition reviewed. USCIS expects proof that aligns with its requirements in the format it expects, and that typically is when applicants realize that they need an immigration lawyer for O-1 visa cases instead of attempting to put the pieces together themselves. From intake to decision, there is an attorney Hardam Tripathi from Trip Law, involved with O-1 petitions in Florida and across the country who can assist you through the process for your clients.",
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp',
   consultationLink = '/appointment',
   consultationText = 'SCHEDULE CONSULTATION',
   eligibilityLink = 'tel:(863)-599-6735',
@@ -50,7 +50,7 @@ const HeroSection = ({
   experienceYears = 15,
 }) => {
   return (
-    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-16 lg:py-28 mt-[70px]">
+    <section className="relative w-full min-h-[700px] lg:min-h-[820px] flex items-center justify-center bg-slate-950 text-white overflow-hidden py-8 lg:py-16 mt-[70px]">
       <div className="absolute inset-0 z-0">
         <Image
           src={bgImage}
@@ -65,7 +65,7 @@ const HeroSection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -84,7 +84,7 @@ const HeroSection = ({
               {mainHeading}
             </h1>
 
-            <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-10">
+            <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-6">
               {description}
             </p>
 

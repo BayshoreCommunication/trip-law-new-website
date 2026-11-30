@@ -11,7 +11,7 @@ const LicensedAttorneySection = ({
   description = 'A lot of immigration filings get prepared by staff with little real oversight from a licensed attorney, and clients usually don\'t find out until the case has already stalled. A Florida Bar licensed attorney reviews every case personally, from the first eligibility check through the final decision. As an immigration lawyer lakeland fl clients can actually reach directly, our whole approach is built so the person who signs off on your strategy is the same person who answers your questions, preps you for the interview, and responds if USCIS or the court raises something. That\'s the difference between a filing service and actual legal representation.',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-20 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-12 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

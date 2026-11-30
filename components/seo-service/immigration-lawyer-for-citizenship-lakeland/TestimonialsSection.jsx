@@ -83,14 +83,14 @@ const reviews = [
       '“One of the best immigration lawyers I have ever met. Tripathy made everything very easy and helped us gain U.S. citizenship. Very friendly, professional, and knowledgeable lawyer. Thank you very much. I wish I could give more than 5 stars.”',
     author: 'Purab Patel',
     location: 'Florida',
-    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png',
+    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.webp',
   },
   {
     quote:
       '“My husband was able to obtain his citizenship thanks to Trip and his team! We are very thankful for their help, dedication, and support throughout the entire process. They truly care about their clients.”',
     author: 'Taylor Made',
     location: 'Florida',
-    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png',
+    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.webp',
   },
   {
     quote:
@@ -106,7 +106,7 @@ const reviews = [
       '“Trip and his team have been professional in helping both my sister-in-law and my mother with their immigration cases. Overall, the firm is very knowledgeable and professional. While minor miscommunication happened at times, I am very satisfied with the service. My sister-in-law successfully passed her interview and will be heading to the U.S. soon. Next up is my mom’s case. Thank you for all your help so far.”',
     author: 'Chandara Chea',
     location: 'Florida',
-    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png',
+    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.webp',
   },
 ];
 
@@ -115,13 +115,13 @@ const TestimonialsSection = ({
   title = 'Trip Law Puts a Licensed Attorney on Every US Citizenship Case',
   description = 'Every US citizenship case at Trip Law is handled by licensed immigration attorneys. Our attorney prepares your N 400, assembles supporting documents and walks into the USCIS interview. An immigration lawyer for citizenship lakeland cases at Trip Law knows how Hillsborough County criminal records interact with USCIS federal review. We understand field office officers\' complex files handling patterns. We know where local applicants create problems on the N 400. Every case stays with the attorney who filed it.',
   testimonialsTitle = "What Trip Law's US Citizenship Clients Are Saying",
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800">
+    <section className="relative w-full py-8 lg:py-8 bg-[#FCFDFE] text-slate-800">
       
       {/* Top 6 Case Studies Section */}
-      <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 mb-20 lg:mb-28">
+      <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 mb-12 lg:mb-16">
         
         {/* Section Top Header */}
         <motion.div
@@ -129,7 +129,7 @@ const TestimonialsSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-14 sm:mb-16"
+          className="flex flex-col items-center text-center mb-10 sm:mb-10"
         >
           {/* Tagline Subtitle */}
           <div className="flex items-center gap-3 mb-2">
@@ -159,7 +159,7 @@ const TestimonialsSection = ({
         </motion.div>
 
         {/* 6 Case Study White Cards Grid (3 Cols x 2 Rows) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {caseStudies.map((item, idx) => (
             <motion.div
               key={idx}
@@ -190,7 +190,7 @@ const TestimonialsSection = ({
       </div>
 
       {/* Bottom Dark Navy Testimonials Container with Top Downward Curve */}
-      <div className="relative w-full bg-[#0B1829] text-white pt-24 pb-16 lg:pb-24 mt-10">
+      <div className="relative w-full bg-[#0B1829] text-white pt-24 pb-16 lg:pb-24 mt-6">
         
         {/* SVG Top Downward Curve Wave Divider */}
         <div className="absolute top-0 inset-x-0 -translate-y-[99%] w-full overflow-hidden leading-none z-20 pointer-events-none">
@@ -227,7 +227,7 @@ const TestimonialsSection = ({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, ease: 'easeOut' }}
-            className="flex flex-col items-center text-center mb-14 sm:mb-16"
+            className="flex flex-col items-center text-center mb-10 sm:mb-10"
           >
             {/* Quotation Icon Circle */}
             <div className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-red-700/20 border border-red-500/40 flex items-center justify-center text-red-500 text-3xl font-serif mb-4 shadow-lg">
@@ -241,7 +241,7 @@ const TestimonialsSection = ({
           </motion.div>
 
           {/* 4 Testimonial Review Cards Grid (4 Columns) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-6 items-stretch mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-6 items-stretch mb-10">
             {reviews.map((rev, idx) => (
               <motion.div
                 key={idx}

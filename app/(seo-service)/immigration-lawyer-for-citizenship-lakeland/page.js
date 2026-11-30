@@ -38,26 +38,26 @@ export const metadata = {
 
 export default function ImmigrationLawyerLakelandPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-[600px] md:min-h-[720px] bg-white">
       <HeroSection
         locationTitle="IMMIGRATION LAWYER FOR CITIZENSHIP IN LAKELAND"
         mainHeading="Immigration Lawyer for Citizenship in Lakeland — Apply Right & Become a U.S. Citizen"
         description="Are you sure your citizenship application will not be denied? Most Florida applicants discover application issues at their USCIS interview. Our immigration lawyer for citizenship lakeland at Trip Law guides applicants from application decision to final oath taking ceremony. We review your full immigration and legal history before the officer does. We make sure a single issue cannot cause your citizenship case denial."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
         consultationLink="/appointment"
         eligibilityLink="tel:(863)-599-6735"
         experienceYears={15}
       />
 
       <EligibilitySection
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.webp"
       />
 
       <PathwaysSection
         tagline="SPECIAL CITIZENSHIP PATHWAYS"
         title="Special Paths to U.S. Citizenship for Lakeland, FL Applicants"
         subtitle1="Federal law includes several paths and Lakeland applicants sometimes qualify for a shorter or entirely different citizenship process."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.webp"
       />
 
       <DocumentsSection
@@ -65,7 +65,7 @@ export default function ImmigrationLawyerLakelandPage() {
         titlePrefix="Documents Needed for a "
         titleHighlight="American Citizenship Application"
         description="Before you begin filing for the entity requirements of Form N-400, collect the following supporting documents:"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.webp"
       />
 
       <HighRiskCasesSection
@@ -78,7 +78,7 @@ export default function ImmigrationLawyerLakelandPage() {
         badgeText="CITIZENSHIP RISKS"
         title="Why Citizenship Applicants Get Denied or Delayed Without Immigration Lawyer In Lakeland, Florida"
         description="USCIS denies and delays naturalization applications for identifiable, preventable reasons. An immigration lawyer for citizenship in Lakeland reviews files to prevent any denial."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp"
       />
 
       <ProcessTimelineSection
@@ -110,7 +110,7 @@ export default function ImmigrationLawyerLakelandPage() {
         description="Whether you’re applying for citizenship, bringing family to the U.S., or resolving complex immigration issues, our attorneys provide strategic legal guidance at every step."
         buttonText="Schedule Consultation"
         buttonLink="/appointment"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.webp"
       />
 
       <WhyChooseUsSection
@@ -126,7 +126,7 @@ export default function ImmigrationLawyerLakelandPage() {
         heroImage="/assets/seo-service/trip-law.jpeg"
         heroImageAlt="Attorney Tripathy Seated at Desk Assisting Lakeland Citizenship Applicants"
         heroImageTitle="Attorney-Guided Citizenship Application Process in Lakeland FL"
-        ctaBgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        ctaBgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
         consultationLink="/appointment"
       />
 
@@ -135,7 +135,7 @@ export default function ImmigrationLawyerLakelandPage() {
         title="Trip Law Puts a Licensed Attorney on Every US Citizenship Case"
         description="Every US citizenship case at Trip Law is handled by licensed immigration attorneys. Our attorney prepares your N 400, assembles supporting documents and walks into the USCIS interview. An immigration lawyer for citizenship lakeland cases at Trip Law knows how Hillsborough County criminal records interact with USCIS federal review. We understand field office officers' complex files handling patterns. We know where local applicants create problems on the N 400. Every case stays with the attorney who filed it."
         testimonialsTitle="What Trip Law's US Citizenship Clients Are Saying"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp"
       />
 
       <PracticeAreasCitiesSection
@@ -158,7 +158,7 @@ export default function ImmigrationLawyerLakelandPage() {
         rightImage="/assets/seo-service/trip-law.jpeg"
         rightImageAlt="Apply for U.S. Citizenship with Lakeland Immigration Lawyer Trip Law"
         rightImageTitle="Start Your U.S. Citizenship Naturalization Application Today"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.webp"
       />
 
       <FaqSection
@@ -166,11 +166,11 @@ export default function ImmigrationLawyerLakelandPage() {
         title="US Citizenship Lawyer Frequently Asked Questions"
         description="Answers to common questions about the U.S. citizenship and naturalization process."
         consultationLink="/appointment"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
         passportImage="/assets/seo-service/trip-law.jpeg"
         passportImageAlt="U.S. Citizenship Lawyer Answering N-400 Naturalization Questions"
         passportImageTitle="Lakeland Naturalization & Citizenship FAQ Legal Guidance"
-        ctaBgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.png"
+        ctaBgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.webp"
       />
     </main>
   );

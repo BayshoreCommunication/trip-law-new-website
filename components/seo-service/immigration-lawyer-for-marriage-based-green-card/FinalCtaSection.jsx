@@ -13,7 +13,7 @@ const FinalCtaSection = ({
   consultationText = 'SCHEDULE CONSULTATION',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-slate-950 text-white overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-slate-950 text-white overflow-hidden">
       <div className="w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -26,7 +26,7 @@ const FinalCtaSection = ({
             {title}
           </h2>
 
-          <p className="text-slate-300 font-normal text-base sm:text-lg md:text-xl leading-relaxed mb-10 max-w-3xl">
+          <p className="text-slate-300 font-normal text-base sm:text-lg md:text-xl leading-relaxed mb-6 max-w-3xl">
             {description}
           </p>
 

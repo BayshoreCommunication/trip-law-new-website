@@ -66,11 +66,11 @@ const WhyTrustUsSection = ({
   description = 'Local business conditions require localized legal strategies to satisfy discerning federal immigration adjudicators. Our deep regional commercial knowledge always gives your petition a distinct competitive advantage.',
   buttonText = 'Schedule Consultation',
   buttonLink = '/appointment',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.webp',
   services = defaultServices,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#0B1829] text-white overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#0B1829] text-white overflow-hidden">
       {bgImage && (
         <div className="absolute inset-0 pointer-events-none z-0">
           <Image
@@ -91,7 +91,7 @@ const WhyTrustUsSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-14 sm:mb-16"
+          className="flex flex-col items-center text-center mb-10 sm:mb-10"
         >
           <div className="flex items-center gap-2 mb-3">
             <span className="text-red-500 font-bold text-xs sm:text-sm tracking-widest uppercase">
@@ -109,7 +109,7 @@ const WhyTrustUsSection = ({
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch mb-8">
           {services.map((item, idx) => (
             <motion.div
               key={idx}

@@ -69,7 +69,7 @@ export function ConsultationCtaContent() {
         >
           <div className="flex items-center justify-center">
             <Image
-              src="/assets/home/Consultation.png"
+              src="/assets/home/Consultation.webp"
               alt="about-image"
               className=""
               rel="preload"

@@ -38,12 +38,12 @@ export const metadata = {
 
 export default function ImmigrationLawyerForO1VisaPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-[600px] md:min-h-[720px] bg-white">
       <HeroSection
         locationTitle="IMMIGRATION LAWYER FOR O-1 VISA"
         mainHeading="Immigration Lawyer for O-1 Visa: Build a Strong Extraordinary Ability Petition"
         description="The O-1 visa is for workers who have a great contribution in the sciences, education, business, athletics, arts, or motion picture and television industry. A well written resume isn't going to get a petition reviewed. USCIS expects proof that aligns with its requirements in the format it expects, and that typically is when applicants realize that they need an immigration lawyer for O-1 visa cases instead of attempting to put the pieces together themselves. From intake to decision, there is an attorney Hardam Tripathi from Trip Law, involved with O-1 petitions in Florida and across the country who can assist you through the process for your clients."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
         consultationLink="/appointment"
         eligibilityLink="tel:(863)-599-6735"
         experienceYears={15}
@@ -52,14 +52,14 @@ export default function ImmigrationLawyerForO1VisaPage() {
       <EligibilitySection
         title="Ready to Apply for an O-1 Visa? Check Your Eligibility First"
         description="Your O-1 eligibility depends on whether your achievements and expertise meet the requirements for extraordinary ability or achievement."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.webp"
       />
 
       <PathwaysSection
         tagline="O-1 VISA PATHWAYS"
         title="Special Paths to an O-1 Visa for Extraordinary Ability Professionals"
         subtitle1="Different O-1 cases follow different scripts. The category is broken down into two tracks by the U.S. Citizenship and Immigration Services (USCIS), O-1A and O-1B. The right track depends on the applicant’s professional history,field, and how the petition gets structured."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.webp"
       />
 
       <DocumentsSection
@@ -67,7 +67,7 @@ export default function ImmigrationLawyerForO1VisaPage() {
         titlePrefix="Documents Needed for an "
         titleHighlight="O-1 Visa Application"
         description="How strong a petition looks usually comes down to how well the paperwork is put together. The categories below matter most."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.webp"
       />
 
       <HighRiskCasesSection
@@ -80,7 +80,7 @@ export default function ImmigrationLawyerForO1VisaPage() {
         badgeText="O-1 RISKS & DELAYS"
         title="Why O-1 Visa Applications Get Denied or Delayed Without an Immigration Lawyer"
         description="The O-1 is a genuinely difficult category to document well. Applicants with strong credentials still lose cases, usually over mistakes that were entirely avoidable."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp"
       />
 
       <ProcessTimelineSection
@@ -152,7 +152,7 @@ export default function ImmigrationLawyerForO1VisaPage() {
         rightImage="/assets/seo-service/trip-law.jpeg"
         rightImageAlt="Start Your O-1 Visa Case With TripLaw Today"
         rightImageTitle="Start Your O-1 Visa Application Today"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.webp"
       />
 
       <FaqSection
@@ -160,7 +160,7 @@ export default function ImmigrationLawyerForO1VisaPage() {
         title="O-1 Visa Lawyer Frequently Asked Questions"
         description="Answers to common questions about the O-1 visa application process."
         consultationLink="/appointment"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
       />
     </main>
   );

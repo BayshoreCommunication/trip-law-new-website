@@ -39,7 +39,7 @@ const PracticeAreasCitiesSection = ({
   email = 'info@trip-law.com',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         
         {/* Section Top Header */}
@@ -48,7 +48,7 @@ const PracticeAreasCitiesSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-14 sm:mb-16"
+          className="flex flex-col items-center text-center mb-10 sm:mb-10"
         >
           <div className="flex items-center gap-2 mb-3">
             <span className="text-red-700 font-bold text-xs sm:text-sm tracking-widest uppercase">
@@ -67,7 +67,7 @@ const PracticeAreasCitiesSection = ({
         </motion.div>
 
         {/* Office Location & Practice Areas Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch mb-10">
           
           {/* Left Column: Practice Areas Grid (7 cols) */}
           <motion.div
@@ -136,7 +136,7 @@ const PracticeAreasCitiesSection = ({
                 Lakeland Main Office
               </h3>
 
-              <div className="space-y-6 text-sm sm:text-base text-slate-200">
+              <div className="space-y-4 text-sm sm:text-base text-slate-200">
                 <div className="flex items-start gap-4">
                   <div className="w-10 h-10 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-red-400 flex-shrink-0">
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -180,7 +180,7 @@ const PracticeAreasCitiesSection = ({
               </div>
 
               {/* Location Map */}
-              <div className="mt-6 rounded-2xl overflow-hidden border border-slate-700/80 h-[200px] w-full shadow-inner">
+              <div className="mt-5 rounded-2xl overflow-hidden border border-slate-700/80 h-[200px] w-full shadow-inner">
                 <iframe
                   title="Trip Law Lakeland Office Location Map"
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3523.5188612151624!2d-81.95662768493196!3d27.97805598268153!2m3!1f0!f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88dd396b27e1d5eb%3A0x6b7fa579294e5e41!2s1820%20Florida%20Ave%20S%20ste%20c%2C%20Lakeland%2C%20FL%2033803!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus"
@@ -195,7 +195,7 @@ const PracticeAreasCitiesSection = ({
               </div>
             </div>
 
-            <div className="pt-6 border-t border-slate-700/80 mt-6">
+            <div className="pt-6 border-t border-slate-700/80 mt-5">
               <Link
                 href="/appointment"
                 className="w-full inline-flex items-center justify-center gap-3 px-6 py-3.5 bg-red-700 hover:bg-red-800 text-white font-bold text-sm uppercase rounded-xl transition-colors"

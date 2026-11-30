@@ -10,7 +10,7 @@ const DenialReasonsSection = ({
   badgeText = 'EB-2 RISKS & DELAYS',
   title = 'Why EB-2 Green Card Applications Get Denied or Delayed Without an Immigration Lawyer',
   description = 'Some denials happen due to specific problems that an experienced EB-2 attorney would have flagged before the petition ever reached USCIS.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp',
   reasons = [
     {
       title: 'Incorrect EB-2 Classification Selection',
@@ -43,7 +43,7 @@ const DenialReasonsSection = ({
   ],
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#F8FAFC] text-slate-800 overflow-hidden">
       {/* Background Image */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
@@ -58,7 +58,7 @@ const DenialReasonsSection = ({
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         {/* Section Header */}
-        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-8 sm:mb-10">
           <span className="text-red-700 font-bold text-xs sm:text-sm tracking-widest uppercase mb-3">
             {badgeText}
           </span>

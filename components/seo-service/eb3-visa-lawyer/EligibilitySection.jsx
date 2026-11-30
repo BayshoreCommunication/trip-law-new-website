@@ -10,7 +10,7 @@ const EligibilitySection = ({
   title = 'Ready to Apply for an EB3 Visa? Check Your Eligibility First',
   subtitleBold = '',
   description = 'Does your EB3 application meet every requirement before you take the next step? The EB3 category covers three types of workers. Each one has different rules for experience, education and wait times. Getting this wrong at start can cost you a year or more in delays. Our eb3 visa lawyer in Florida at Trip Law help you review your job offer, qualifications and employer requirements before petitioning.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.webp',
   cardTitle = 'Ready to Apply for an EB3 Visa?',
   cardSubtitle = 'Check Your Eligibility First',
   eligibilityListLeft = [
@@ -27,7 +27,7 @@ const EligibilitySection = ({
   ],
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#F8FAFC] text-slate-800 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={bgImage}
@@ -41,7 +41,7 @@ const EligibilitySection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           <motion.div
             initial={{ opacity: 0, x: -30 }}

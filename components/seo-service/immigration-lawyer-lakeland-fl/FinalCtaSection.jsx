@@ -18,10 +18,10 @@ const FinalCtaSection = ({
   rightImage = '/assets/seo-service/trip-law.jpeg',
   rightImageAlt = 'Schedule Legal Consultation with Lakeland FL Immigration Attorney',
   rightImageTitle = 'Get Strategic Immigration Representation in Lakeland Florida',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.webp',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#0B1829] text-white overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#0B1829] text-white overflow-hidden">
       {bgImage && (
         <div className="absolute inset-0 pointer-events-none z-0">
           <Image
@@ -37,7 +37,7 @@ const FinalCtaSection = ({
       )}
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -59,7 +59,7 @@ const FinalCtaSection = ({
               {titleSuffix}
             </h2>
 
-            <p className="text-slate-200 text-base sm:text-lg font-normal leading-relaxed mb-8 max-w-2xl">
+            <p className="text-slate-200 text-base sm:text-lg font-normal leading-relaxed mb-6 max-w-2xl">
               {description}
             </p>
 

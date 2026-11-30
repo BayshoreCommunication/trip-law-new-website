@@ -71,15 +71,15 @@ const FaqSection = ({
   title = 'Florida Marriage Based Green Card Lawyer Frequently Asked Questions',
   description = 'Answers to common questions about the marriage based green card application process.',
   consultationLink = '/appointment',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp',
   passportImage = '/assets/seo-service/trip-law.jpeg',
   passportImageAlt = 'Marriage-Based Green Card Attorney Guiding Spousal Visa Process',
   passportImageTitle = 'US Marriage Green Card Application FAQs & USCIS Interview Prep',
-  ctaBgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.png',
+  ctaBgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/services-bg.webp',
   faqs = defaultFaqs,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FCFDFE] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FCFDFE] text-slate-800 overflow-hidden">
       
       {/* Background Overlay image */}
       {bgImage && (
@@ -104,7 +104,7 @@ const FaqSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-start text-left mb-12 sm:mb-16"
+          className="flex flex-col items-start text-left mb-8 sm:mb-10"
         >
           {/* Scales Icon */}
           <div className="text-red-700 mb-2">

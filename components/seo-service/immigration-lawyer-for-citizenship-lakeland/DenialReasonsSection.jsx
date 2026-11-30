@@ -89,12 +89,12 @@ const DenialReasonsSection = ({
   badgeText = 'CITIZENSHIP RISKS',
   title = 'Why Citizenship Applicants Get Denied or Delayed Without Immigration Lawyer In Lakeland, Florida',
   description = 'USCIS denies and delays naturalization applications for identifiable, preventable reasons. An immigration lawyer for citizenship in Lakeland reviews files to prevent any denial.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp',
   tags = defaultTags,
   reasons = defaultReasons,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-16 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-16 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       {/* Next.js Background Image */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
@@ -110,7 +110,7 @@ const DenialReasonsSection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
           
           {/* Left Column Outer Wrapper (Sticky ONLY on desktop lg: screens) */}
           <div className="lg:col-span-5 lg:sticky lg:top-24 lg:self-start">
@@ -138,12 +138,12 @@ const DenialReasonsSection = ({
               <div className="h-[3px] w-16 bg-red-700 rounded-full mb-6" />
 
               {/* Description */}
-              <p className="text-slate-600 text-base sm:text-lg font-normal leading-relaxed mb-8">
+              <p className="text-slate-600 text-base sm:text-lg font-normal leading-relaxed mb-6">
                 {description}
               </p>
 
               {/* Feature Pill Tags */}
-              <div className="flex flex-wrap gap-2.5 mb-8">
+              <div className="flex flex-wrap gap-2.5 mb-6">
                 {tags.map((tag, idx) => (
                   <div
                     key={idx}

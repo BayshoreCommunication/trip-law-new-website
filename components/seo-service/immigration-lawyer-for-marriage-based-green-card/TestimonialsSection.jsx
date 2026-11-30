@@ -67,14 +67,14 @@ const reviews = [
       '“One of the best immigration lawyers I have ever met. Tripathy made everything very easy and helped us gain U.S. citizenship. Very friendly, professional, and knowledgeable lawyer. Thank you very much. I wish I could give more than 5 stars.”',
     author: 'Purab Patel',
     location: 'Florida',
-    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png',
+    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.webp',
   },
   {
     quote:
       '“My husband was able to obtain his citizenship thanks to Trip and his team! We are very thankful for their help, dedication, and support throughout the entire process. They truly care about their clients.”',
     author: 'Taylor Made',
     location: 'Florida',
-    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png',
+    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.webp',
   },
   {
     quote:
@@ -90,14 +90,14 @@ const reviews = [
       '“Trip and his team have been professional in helping both my sister-in-law and my mother with their immigration cases. Overall, the firm is very knowledgeable and professional. While minor miscommunication happened at times, I am very satisfied with the service. My sister-in-law successfully passed her interview and will be heading to the U.S. soon. Next up is my mom’s case. Thank you for all your help so far.”',
     author: 'Chandara Chea',
     location: 'Florida',
-    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png',
+    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.webp',
   },
   {
     quote:
       '“I’m very grateful to Mr. Trip and his team for their support throughout my IR-1 visa process. They were always professional, patient, and attentive, providing video guidance and helping me prepare for my interview. They carefully ensured all my documents were in order and kept me informed at every step. I truly appreciate their dedication and highly recommend Mr. Trip for anyone seeking assistance with immigration matters.”',
     author: 'Tanjia Mou',
     location: 'Florida',
-    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-3.png',
+    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-3.webp',
   },
 ];
 
@@ -106,13 +106,13 @@ const TestimonialsSection = ({
   title = 'Why Florida Couples Trust Trip Law With Their Marriage Based Green Card Case',
   description = 'Couples in Florida trust Trip Law for our personalized legal strategies that reflect your unique story rather than using one-size-fits-all approach.',
   testimonialsTitle = 'What Florida Clients Are Saying About Trip Law',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800">
+    <section className="relative w-full py-8 lg:py-8 bg-[#FCFDFE] text-slate-800">
       
       {/* Top Case Studies Section */}
-      <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 mb-20 lg:mb-28">
+      <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 mb-12 lg:mb-16">
         
         {/* Section Top Header */}
         <motion.div
@@ -120,7 +120,7 @@ const TestimonialsSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-14 sm:mb-16"
+          className="flex flex-col items-center text-center mb-10 sm:mb-10"
         >
           <div className="flex items-center gap-3 mb-2">
             <div className="h-[2px] w-10 sm:w-14 bg-red-700/60 rounded-full" />
@@ -146,7 +146,7 @@ const TestimonialsSection = ({
         </motion.div>
 
         {/* 5 Case Study Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {caseStudies.map((item, idx) => (
             <motion.div
               key={idx}
@@ -174,7 +174,7 @@ const TestimonialsSection = ({
       </div>
 
       {/* Bottom Dark Navy Testimonials Container with Top Downward Curve Wave */}
-      <div className="relative w-full bg-[#0B1829] text-white pt-24 pb-16 lg:pb-24 mt-10">
+      <div className="relative w-full bg-[#0B1829] text-white pt-24 pb-16 lg:pb-24 mt-6">
         
         {/* SVG Top Downward Curve Wave Divider */}
         <div className="absolute top-0 inset-x-0 -translate-y-[99%] w-full overflow-hidden leading-none z-20 pointer-events-none">
@@ -208,7 +208,7 @@ const TestimonialsSection = ({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, ease: 'easeOut' }}
-            className="flex flex-col items-center text-center mb-14 sm:mb-16"
+            className="flex flex-col items-center text-center mb-10 sm:mb-10"
           >
             <div className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-red-700/20 border border-red-500/40 flex items-center justify-center text-red-500 text-3xl font-serif mb-4 shadow-lg">
               “
@@ -220,7 +220,7 @@ const TestimonialsSection = ({
           </motion.div>
 
           {/* Testimonials Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch mb-10">
             {reviews.map((rev, idx) => (
               <motion.div
                 key={idx}

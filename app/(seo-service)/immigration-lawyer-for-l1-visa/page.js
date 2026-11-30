@@ -38,12 +38,12 @@ export const metadata = {
 
 export default function L1VisaLawyerPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-[600px] md:min-h-[720px] bg-white">
       <HeroSection
         locationTitle="IMMIGRATION LAWYER FOR L1 VISA IN FLORIDA"
         mainHeading="Immigration Lawyer for L1 Visa in Florida — Obtain Your Intracompany Transferee Visa Faster"
         description="For Florida businesses, delays and denials in L1 intracompany visas can cost crucial opportunities. Without a skilled immigration lawyer for l1 visa, companies may overlook subtle requirements. At Trip Law, P.A, our team brings more than a decade of combined experience in immigration law to help Florida businesses with their work visa applications. We work with Polk County employers moving executives and specialists into Florida fast. With strong record of successful cases, you can rely on our team for careful guidance toward full immigration compliance without unnecessary delays."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
         consultationLink="/appointment"
         eligibilityLink="tel:(863)-599-6735"
         experienceYears={15}
@@ -52,14 +52,14 @@ export default function L1VisaLawyerPage() {
       <EligibilitySection
         title="Ready to Apply for an L1 Visa? Check Your Eligibility First"
         description="Are you sure your L1 visa application meets every USCIS eligibility requirement? Before starting your petition, you must verify that all core legal criteria are met. Both the foreign business and the domestic U.S. branch must satisfy strict federal rules. Your foreign employee also needs continuous qualifying employment experience within the last three years. Our experienced team evaluates your corporate structure to build a highly effective legal strategy."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.webp"
       />
 
       <PathwaysSection
         tagline="L-1 VISA PATHWAYS"
         title="Pathways for L1 Visa Applicants"
         subtitle1="Companies can use several L 1 pathways depending on the employee’s role and the corporate structure."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/pathways-bg.webp"
       />
 
       <DocumentsSection
@@ -67,7 +67,7 @@ export default function L1VisaLawyerPage() {
         titlePrefix="Which Documents You Need for an "
         titleHighlight="L1 Visa Application"
         description="Successful L1 petitions depend on thorough documentation of corporate relationship and beneficiary’s role. Our firm helps compile and organize all required evidence:"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/documents-bg.webp"
       />
 
       <HighRiskCasesSection
@@ -80,7 +80,7 @@ export default function L1VisaLawyerPage() {
         badgeText="L-1 RISKS & DELAYS"
         title="Common Reason L1 Visa Applicants Get Denied or Delayed"
         description="Understanding these pitfalls helps to prevent any denial or delayed issue while applying work visa."
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp"
       />
 
       <ProcessTimelineSection
@@ -152,7 +152,7 @@ export default function L1VisaLawyerPage() {
         rightImage="/assets/seo-service/trip-law.jpeg"
         rightImageAlt="Start Your L1 Visa Petition With Trip Law Today"
         rightImageTitle="Start Your L1 Visa Application Today"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/cta-bg.webp"
       />
 
       <FaqSection
@@ -160,7 +160,7 @@ export default function L1VisaLawyerPage() {
         title="Frequently Asked Questions From L1 Visa Immigrants"
         description="Answers to common questions about L1A and L1B intracompany transferee visas in Florida."
         consultationLink="/appointment"
-        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png"
+        bgImage="/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp"
       />
     </main>
   );

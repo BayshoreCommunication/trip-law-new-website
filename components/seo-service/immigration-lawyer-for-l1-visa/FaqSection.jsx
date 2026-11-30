@@ -12,7 +12,7 @@ const FaqSection = ({
   title = 'Frequently Asked Questions From L1 Visa Immigrants',
   description = 'Answers to common questions about L1A and L1B intracompany transferee visas in Florida.',
   consultationLink = '/appointment',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/hero-bg.webp',
   faqs = [
     {
       q: 'Does L1 visa require any labor certification or PERM?',
@@ -51,7 +51,7 @@ const FaqSection = ({
   };
 
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#061224] text-white overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#061224] text-white overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
           src={bgImage}
@@ -64,7 +64,7 @@ const FaqSection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-8 sm:mb-10">
           <span className="text-red-500 font-bold text-xs sm:text-sm tracking-widest uppercase mb-3">
             {tagline}
           </span>
@@ -77,7 +77,7 @@ const FaqSection = ({
           </p>
         </div>
 
-        <div className="max-w-4xl mx-auto flex flex-col gap-4 mb-16">
+        <div className="max-w-4xl mx-auto flex flex-col gap-4 mb-10">
           {faqs.map((faq, idx) => {
             const isOpen = openIdx === idx;
             return (
@@ -121,7 +121,7 @@ const FaqSection = ({
           <h3 className={`text-2xl sm:text-3xl font-bold text-white mb-4 ${bitter.className}`}>
             Have Questions About Your L1 Intracompany Visa?
           </h3>
-          <p className="text-slate-200 text-base sm:text-lg max-w-2xl mb-8">
+          <p className="text-slate-200 text-base sm:text-lg max-w-2xl mb-6">
             Talk directly with Attorney Hardam Tripathi to evaluate your company's L1A or L1B transferee qualifications.
           </p>
           <Link

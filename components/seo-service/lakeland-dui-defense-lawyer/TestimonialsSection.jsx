@@ -45,14 +45,14 @@ const reviews = [
       '“One of the best lawyers I have ever met. Tripathy made everything very easy and helped us navigate our legal issues. Very friendly, professional, and knowledgeable lawyer. Thank you very much. I wish I could give more than 5 stars.”',
     author: 'Purab Patel',
     location: 'Lakeland, FL',
-    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png',
+    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.webp',
   },
   {
     quote:
       '“My husband was able to resolve his case thanks to Trip and his team! We are very thankful for their help, dedication, and support throughout the entire process. They truly care about their clients.”',
     author: 'Taylor Made',
     location: 'Polk County, FL',
-    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png',
+    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.webp',
   },
   {
     quote:
@@ -68,7 +68,7 @@ const reviews = [
       '“Trip and his team have been professional in helping both my family and business partners with our legal cases. Overall, the firm is very knowledgeable and professional. I am very satisfied with the service.”',
     author: 'Chandara Chea',
     location: 'Florida',
-    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png',
+    avatar: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.webp',
   },
 ];
 
@@ -77,17 +77,17 @@ const TestimonialsSection = ({
   title = 'Trip Law Puts a Licensed Trial Attorney on Every Polk County DUI Case',
   description = 'Accused drivers need skilled representation from an lakeland dui defense lawyer inside local courts. Trip Law assigns a licensed trial attorney to handle every local case. Local motorists receive dedicated attention from an experienced, highly aggressive trial lawyer. Our legal team works directly with clients to prepare for court hearings.',
   testimonialsTitle = 'What Trip Law\'s Clients Are Saying',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/denial-reasons-bg.webp',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-8 bg-[#FCFDFE] text-slate-800">
-      <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 mb-20 lg:mb-28">
+    <section className="relative w-full py-8 lg:py-8 bg-[#FCFDFE] text-slate-800">
+      <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 mb-12 lg:mb-16">
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-14 sm:mb-16"
+          className="flex flex-col items-center text-center mb-10 sm:mb-10"
         >
           <div className="flex items-center gap-3 mb-2">
             <div className="h-[2px] w-10 sm:w-14 bg-red-700/60 rounded-full" />
@@ -112,7 +112,7 @@ const TestimonialsSection = ({
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-8 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 max-w-5xl mx-auto">
           {caseStudies.map((item, idx) => (
             <motion.div
               key={idx}
@@ -138,7 +138,7 @@ const TestimonialsSection = ({
         </div>
       </div>
 
-      <div className="relative w-full bg-[#0B1829] text-white pt-24 pb-16 lg:pb-24 mt-10">
+      <div className="relative w-full bg-[#0B1829] text-white pt-24 pb-16 lg:pb-24 mt-6">
         <div className="absolute top-0 inset-x-0 -translate-y-[99%] w-full overflow-hidden leading-none z-20 pointer-events-none">
           <svg
             className="relative block w-full h-12 sm:h-20 lg:h-28 text-[#0B1829]"
@@ -169,7 +169,7 @@ const TestimonialsSection = ({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, ease: 'easeOut' }}
-            className="flex flex-col items-center text-center mb-14 sm:mb-16"
+            className="flex flex-col items-center text-center mb-10 sm:mb-10"
           >
             <div className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-red-700/20 border border-red-500/40 flex items-center justify-center text-red-500 text-3xl font-serif mb-4 shadow-lg">
               “
@@ -180,7 +180,7 @@ const TestimonialsSection = ({
             </h2>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-6 items-stretch mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-6 items-stretch mb-10">
             {reviews.map((rev, idx) => (
               <motion.div
                 key={idx}

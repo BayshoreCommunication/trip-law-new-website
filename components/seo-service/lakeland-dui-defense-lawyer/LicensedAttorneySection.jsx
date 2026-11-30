@@ -11,7 +11,7 @@ const LicensedAttorneySection = ({
   description = 'Accused drivers need skilled representation from an lakeland dui defense lawyer inside local courts. Trip Law assigns a licensed trial attorney to handle every local case. Local motorists receive dedicated attention from an experienced, highly aggressive trial lawyer. Our legal team works directly with clients to prepare for court hearings. This direct connection ensures that a strategic defense plan is implemented immediately.',
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-20 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-12 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

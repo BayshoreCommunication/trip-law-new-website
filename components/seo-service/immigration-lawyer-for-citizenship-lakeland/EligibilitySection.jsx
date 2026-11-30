@@ -10,7 +10,7 @@ const EligibilitySection = ({
   title = 'Ready to Apply for Citizenship? Check Your Eligibility First',
   subtitleBold = '',
   description = 'Have you met every residency criterion USCIS demands for citizenship? USCIS reviews your residency length, your physical presence, your time in the country and your criminal record. Our immigration lawyer for citizenship tampa checks every requirement early, files your Form N-400 correctly and prepares you for the English and civics test with confidence.',
-  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.png',
+  bgImage = '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/eligibility-bg.webp',
   cardTitle = 'Ready to Apply for Citizenship?',
   cardSubtitle = 'Check Your Eligibility First',
   eligibilityListLeft = [
@@ -29,7 +29,7 @@ const EligibilitySection = ({
   ],
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#F8FAFC] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#F8FAFC] text-slate-800 overflow-hidden">
       {/* Next.js Background Image */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <Image
@@ -45,7 +45,7 @@ const EligibilitySection = ({
       </div>
 
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           
           {/* Left Column: Heading & Detailed Description */}
           <motion.div

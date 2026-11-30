@@ -110,7 +110,7 @@ const defaultItems = [
     title: 'Detailed Knowledge of USCIS Field Office',
     description:
       'As a local immigration lawyer, we are highly familiar with Florida’s field office processing patterns. We understand officers’ tendencies and document preferences require years to develop. Officers may ask irrelevant questions for N-400 or misrepresent criminal history. Our Lakeland, Florida immigration attorney prevents this.',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-2.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         {/* Court / Building Icon */}
@@ -123,7 +123,7 @@ const defaultItems = [
     title: 'Experience With Prior Denials and High Risk Cases',
     description:
       'Trip has handled citizenship applications involving prior DUIs, old removal orders, domestic incident records and extended travel absences. Our immigration attorney quickly clarifies applicants’ misremembered travel dates or addresses on record to prevent contradictions. Officers may request additional documents. Our attorney responds quickly to avoid delays to prolong your Lakeland, FL case.',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-3.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-3.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         {/* Document Magnifying Glass Icon */}
@@ -136,7 +136,7 @@ const defaultItems = [
     title: 'Written & Flat Fee Agreement Before Engagement',
     description:
       'Every Florida client receives a fee agreement in writing at intake. That number stays fixed when the case gets complicated or USCIS issues a Request for Evidence. Our fee also remains unchanged if the processing timeline extends.',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-4.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-4.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         {/* Document Pen / Contract Icon */}
@@ -149,7 +149,7 @@ const defaultItems = [
     title: 'Multilingual Support Every Step of Process',
     description:
       'The majority of the US’s immigrant population communicates primarily other than English, especially Spanish. Trip’s team handles consultations, document review, civics preparation and interview coaching in client’s primary language.',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-5.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         {/* Globe Multilingual Icon */}
@@ -162,7 +162,7 @@ const defaultItems = [
     title: 'Direct Attorney Access and Protecting Records',
     description:
       'Florida clients reach the attorney directly with questions about their file. Those questions get answered by the person who filed the application. Additionally applicants might get verbal approval during the interview and receive written concern notice weeks later. Immigration attorney responds within the required timeframe.',
-    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.png',
+    image: '/assets/seo-service/immigration-lawyer-for-citizenship-lakeland/why-choose-6.webp',
     icon: (
       <svg className="w-6 h-6 text-red-700" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
         {/* Scales / Attorney Protection Icon */}
@@ -179,7 +179,7 @@ const WhyChooseUsSection = ({
   items = defaultItems,
 }) => {
   return (
-    <section className="relative w-full py-16 lg:py-24 bg-[#FAFBFD] text-slate-800 overflow-hidden">
+    <section className="relative w-full py-8 lg:py-14 bg-[#FAFBFD] text-slate-800 overflow-hidden">
       <div className="relative z-10 w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
         
         {/* Section Centered Header */}
@@ -188,7 +188,7 @@ const WhyChooseUsSection = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="flex flex-col items-center text-center mb-14 sm:mb-20"
+          className="flex flex-col items-center text-center mb-10 sm:mb-12"
         >
           {/* Tagline Subtitle */}
           <div className="flex items-center gap-3 mb-3">
@@ -218,7 +218,7 @@ const WhyChooseUsSection = ({
         </motion.div>
 
         {/* Vertical Connected Stepper List (Logo + Bar + Dot) */}
-        <div className="flex flex-col gap-8 relative">
+        <div className="flex flex-col gap-6 relative">
           {items.map((item, idx) => {
             const isLast = idx === items.length - 1;
 
