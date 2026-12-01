@@ -6,58 +6,268 @@
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
 <url>
-  <loc>https://trip-law.com/</loc>
+  <loc>https://www.trip-law.com/</loc>
   <lastmod>2024-09-10T09:18:28+00:00</lastmod>
   <priority>1.00</priority>
 </url>
 <url>
-  <loc>https://trip-law.com/appointment</loc>
+  <loc>https://www.trip-law.com/about</loc>
   <lastmod>2024-09-10T09:18:28+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://trip-law.com/privacy-policy</loc>
+  <loc>https://www.trip-law.com/services</loc>
+  <lastmod>2024-09-10T09:18:28+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/appointment</loc>
   <lastmod>2024-09-10T09:18:28+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://trip-law.com/disclaimers-and-terms-of-use</loc>
+  <loc>https://www.trip-law.com/blog</loc>
   <lastmod>2024-09-10T09:18:28+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://trip-law.com/angel-investor</loc>
+  <loc>https://www.trip-law.com/contact</loc>
   <lastmod>2024-09-10T09:18:28+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://trip-law.com/terms-of-service</loc>
+  <loc>https://www.trip-law.com/news</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/career</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/angel-investor</loc>
   <lastmod>2024-09-10T09:18:28+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://trip-law.com/legal-information</loc>
+  <loc>https://www.trip-law.com/legal-information</loc>
   <lastmod>2024-09-10T09:18:28+00:00</lastmod>
+  <priority>0.60</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/privacy-policy</loc>
+  <lastmod>2024-09-10T09:18:28+00:00</lastmod>
+  <priority>0.50</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/terms-of-service</loc>
+  <lastmod>2024-09-10T09:18:28+00:00</lastmod>
+  <priority>0.50</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/disclaimers-and-terms-of-use</loc>
+  <lastmod>2024-09-10T09:18:28+00:00</lastmod>
+  <priority>0.50</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/credits</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.50</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/asylum-lawyer-lakeland</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/e2-visa-lawyer-florida</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/eb1-visa-lawyer-florida</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/eb2-green-card-lawyer</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/eb3-visa-lawyer</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/h1b-visa-lawyer</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/immigration-lawyer-for-citizenship-lakeland</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/immigration-lawyer-for-l1-visa</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/immigration-lawyer-for-marriage-based-green-card</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/immigration-lawyer-for-o1-visa</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/immigration-lawyer-lakeland-fl</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/lakeland-dui-defense-lawyer</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/t-visa-lawyer</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/u-visa-immigration-lawyer</loc>
+  <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+  <priority>0.90</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/green-card-through-marriage</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://trip-law.com/services</loc>
-  <lastmod>2024-09-10T09:18:28+00:00</lastmod>
+  <loc>https://www.trip-law.com/services/green-card-through-immediate-relative</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://trip-law.com/about</loc>
-  <lastmod>2024-09-10T09:18:28+00:00</lastmod>
+  <loc>https://www.trip-law.com/services/green-card-through-consular-processing</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://trip-law.com/blog</loc>
-  <lastmod>2024-09-10T09:18:28+00:00</lastmod>
+  <loc>https://www.trip-law.com/services/h1b-visa</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://trip-law.com/blog/how-criminal-charges-can-impact</loc>
+  <loc>https://www.trip-law.com/services/l1-visa</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/o1-visa</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/eb1-visa</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/eb2-visa</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/eb3-visa</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/vawa</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/u-visa</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/asylum</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/t-visa</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/bond-hearing</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/master-celender-hearing</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/individual-hearing</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/waivers</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/e2-treaty-visas</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/citizenship</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/naturalization-and-citizenship</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/services/green-card</loc>
+  <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/blog/visa-overstay</loc>
+  <lastmod>2026-05-10T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/blog/us-immigration-options-entrepreneur-visa-law</loc>
+  <lastmod>2026-05-14T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/blog/how-criminal-charges-can-impact</loc>
   <lastmod>2026-05-23T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://www.trip-law.com/blog/what-to-do-if-your-immigration-application-is-stuck-in-administrative-processing</loc>
+  <lastmod>2026-05-25T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
@@ -93,11 +303,6 @@
 <url>
   <loc>https://www.trip-law.com/blog/what-are-your-rights-during-an-immigration-raid-or-arrest</loc>
   <lastmod>2026-07-21T00:00:00+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.trip-law.com/blog/what-to-do-if-your-immigration-application-is-stuck-in-administrative-processing</loc>
-  <lastmod>2026-05-25T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
@@ -180,11 +385,4 @@
   <lastmod>2026-11-29T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
-<url>
-  <loc>https://trip-law.com/contact</loc>
-  <lastmod>2024-09-10T09:18:28+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-
-
 </urlset>
