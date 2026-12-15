@@ -98,6 +98,7 @@ const postDate = (date) =>
     year: "numeric",
     month: "long",
     day: "numeric",
+    timeZone: "UTC",
   });
 
 function Paragraph({ children, className = "" }) {
@@ -152,7 +153,9 @@ function KeyPointsPanel() {
       <ul className="space-y-2 text-left text-[16px] font-semibold leading-[1.65] text-[#2C2C2C]">
         {keyTakeaways.map((point) => (
           <li key={point} className="flex items-start gap-3">
-            <span className="font-bold text-[#C9A84C]">▪</span>
+            <span aria-hidden="true" className="font-bold text-[#C9A84C]">
+              ▪
+            </span>
             <span>{point}</span>
           </li>
         ))}
@@ -211,9 +214,15 @@ function CriteriaTable() {
       <table className="w-full min-w-[620px] border-separate border-spacing-0 text-left text-[15px] text-[#2C2C2C]">
         <thead className="bg-[#1A2B4A] text-white">
           <tr>
-            <th className="px-4 py-3 font-bold">Criteria Requirement</th>
-            <th className="px-4 py-3 font-bold">USCIS Standard</th>
-            <th className="px-4 py-3 font-bold">Key Operational Focus</th>
+            <th scope="col" className="px-4 py-3 font-bold">
+              Criteria Requirement
+            </th>
+            <th scope="col" className="px-4 py-3 font-bold">
+              USCIS Standard
+            </th>
+            <th scope="col" className="px-4 py-3 font-bold">
+              Key Operational Focus
+            </th>
           </tr>
         </thead>
         <tbody>
@@ -241,26 +250,39 @@ function BreakdownTable() {
       <table className="w-full min-w-[620px] border-separate border-spacing-0 text-left text-[15px] text-[#2C2C2C]">
         <thead className="bg-[#1A2B4A] text-white">
           <tr>
-            <th className="px-4 py-3 font-bold">Industry Idea</th>
-            <th className="px-4 py-3 font-bold">Capital Requirements</th>
-            <th className="px-4 py-3 font-bold">US Job Creation Scale</th>
+            <th scope="col" className="px-4 py-3 font-bold">
+              Industry Idea
+            </th>
+            <th scope="col" className="px-4 py-3 font-bold">
+              Capital Requirements
+            </th>
+            <th scope="col" className="px-4 py-3 font-bold">
+              US Job Creation Scale
+            </th>
           </tr>
         </thead>
         <tbody>
-          {breakdownRows.map((row, index) => (
-            <tr
-              key={row[0]}
-              className={index % 2 === 0 ? "bg-[#EAF2FB]" : "bg-white"}
-            >
-              <td className="px-4 py-4 align-top font-bold text-[#1A2B4A]">
-                {row[0]}
-              </td>
-              <td className="px-4 py-4 align-top">{row[1]}</td>
-              <td className="px-4 py-4 align-top font-medium text-[#1A2B4A]">
-                {row[2]}
-              </td>
-            </tr>
-          ))}
+          {breakdownRows.map((row, index) => {
+            const starCount = (row[2].match(/★/g) || []).length;
+            const roleText = row[2].replace(/[★☆]+/g, "").trim();
+            const starGlyphs = row[2].replace(roleText, "").trim();
+            return (
+              <tr
+                key={row[0]}
+                className={index % 2 === 0 ? "bg-[#EAF2FB]" : "bg-white"}
+              >
+                <td className="px-4 py-4 align-top font-bold text-[#1A2B4A]">
+                  {row[0]}
+                </td>
+                <td className="px-4 py-4 align-top">{row[1]}</td>
+                <td className="px-4 py-4 align-top font-medium text-[#1A2B4A]">
+                  <span aria-hidden="true">{starGlyphs}</span>
+                  <span className="sr-only">{starCount} out of 5 stars</span>{" "}
+                  <span>{roleText}</span>
+                </td>
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </div>
@@ -289,32 +311,31 @@ function BlogSidebar({ allBlogsData }) {
   const recentBlogs = getPublishedBlogsWithStatic(allBlogsData);
 
   return (
-    <div className="col-span-2 h-[100%] overflow-x-hidden overflow-y-scroll sm:col-span-1 md:h-[1000px]">
+    <div className="h-full overflow-x-hidden overflow-y-auto lg:h-[1000px]">
       {recentBlogs.map((blogs) => (
         <Link
-          className="mb-4 flex items-center gap-6"
+          className="mb-5 flex flex-col gap-4 sm:flex-row sm:items-center lg:flex-col lg:items-start xl:flex-row xl:items-center"
           key={blogs?.slug}
           href={`/blog/${blogs?.slug}`}
         >
           <Image
             width={180}
-            height={180}
+            height={120}
             src={blogs?.featuredImage?.image?.url}
             alt={blogs?.featuredImage?.altText || blogs?.title}
-            className="flex-shrink-0 object-cover"
-            style={{ objectFit: "cover" }}
+            className="h-[160px] w-full flex-shrink-0 rounded object-cover sm:h-[110px] sm:w-[150px] lg:h-[150px] lg:w-full xl:h-[110px] xl:w-[140px]"
           />
-          <div>
-            <div className="mt-0 text-left text-[0.8rem] italic text-[#2C2C2C] md:text-[.8rem]">
+          <div className="min-w-0 flex-1">
+            <div className="mt-0 text-left text-[0.8rem] italic text-[#2C2C2C]">
               {postDate(blogs?.createdAt)}
             </div>
             <div className="line-clamp-2 text-left text-md font-bold text-[#1A2B4A]">
               {blogs?.title}
             </div>
-            <div className="mb-2 h-6 line-clamp-1 text-[.8rem] font-normal text-[#2C2C2C] md:mb-4">
+            <div className="mb-2 h-6 line-clamp-1 text-[.8rem] font-normal text-[#2C2C2C] md:mb-3">
               {parse(blogs?.body || "")}
             </div>
-            <span className="me-2 inline-block rounded-md bg-[#1A2B4A] px-3 py-1.5 text-sm font-medium text-white hover:bg-[#162030] md:text-lg">
+            <span className="me-2 inline-block rounded-md bg-[#1A2B4A] px-3 py-1.5 text-sm font-medium text-white hover:bg-[#162030]">
               Read More
             </span>
           </div>
@@ -433,8 +454,8 @@ export default function E2VisaBusinessIdeasThatMeetUscisRequirements({
       />
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-4 py-10 md:px-6 md:py-14">
-          <div className="grid grid-cols-1 gap-12 sm:grid-cols-3">
-            <article className="col-span-2 min-w-0 text-[#2C2C2C]">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-3">
+            <article className="col-span-1 min-w-0 text-[#2C2C2C] lg:col-span-2">
               <IntroPanel />
 
               <h1 className="mb-8 max-w-3xl border-b-2 border-[#C9A84C] pb-5 text-[30px] font-bold leading-tight text-[#1A2B4A] sm:text-[34px] md:text-[42px]">
