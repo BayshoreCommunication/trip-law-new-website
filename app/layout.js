@@ -1,10 +1,8 @@
 import Footer from "@/components/Footer";
 import MainNavbar from "@/components/MainNavbar";
-import { Mulish } from "next/font/google";
+import { mulish } from "@/lib/fonts";
 import "./globals.css";
 import { Providers } from "./providers";
-
-const mulish = Mulish({ subsets: ["latin"] });
 
 export const metadata = {
   metadataBase: new URL("https://www.trip-law.com"),

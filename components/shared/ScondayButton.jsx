@@ -1,20 +1,25 @@
-'use client';
-import React from 'react';
-import { Button } from '@nextui-org/react';
-import { useRouter } from 'next/navigation';
+import React from "react";
+import Link from "next/link";
 
-const ScondayButton = ({ title, radius, style, link, selectValue }) => {
-  const router = useRouter();
+const radiusMap = {
+  none: "rounded-none",
+  sm: "rounded-small",
+  md: "rounded-medium",
+  lg: "rounded-large",
+  full: "rounded-full",
+};
+
+const ScondayButton = ({ title, radius = "sm", style = "", link = "/", ariaLabel }) => {
+  const radiusClass = radiusMap[radius] || "rounded-md";
 
   return (
-    <Button
-      radius={radius}
-      size='lg'
-      className={`${style} shadow-lg font-medium text-sm md:text-lg px-10 py-4 mb-2`}
-      onClick={() => router.push(link)}
+    <Link
+      href={link}
+      aria-label={ariaLabel || title}
+      className={`inline-flex items-center justify-center ${radiusClass} ${style} shadow-lg font-medium text-sm md:text-lg px-10 py-3 mb-2 transition-opacity hover:opacity-90`}
     >
       {title}
-    </Button>
+    </Link>
   );
 };
 

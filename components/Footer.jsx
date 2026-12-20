@@ -26,15 +26,15 @@ const Footer = () => {
             <div className="grid justify-center grid-cols-2 gap-8 sm:gap-6 md:grid-cols-5 ">
               <div className="col-span-2 mx-auto mb-6 md:mb-0 md:mx-0">
                 <Link
-                  href="https://www.trip-law.com"
+                  href="/"
                   className="flex items-center justify-center cursor-pointer md:justify-start"
                 >
                   <Image
-                    width={320}
-                    height={200}
-                    src={"/assets/site-logo/footer-logo.png"}
-                    alt="Trip Low"
-                    className="object-cover"
+                    width={220}
+                    height={51}
+                    src="/assets/site-logo/footer-logo.webp"
+                    alt="Trip Law"
+                    className="object-contain w-[220px] h-auto"
                   />
                 </Link>
                 <p className="py-5 text-base font-thin text-center text-gray-300 max-w-96 md:text-left">

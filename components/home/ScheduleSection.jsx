@@ -1,12 +1,9 @@
 import React from "react";
 import SectionLayout from "../shared/SectionLayout";
 import CardMotion from "../motion/CardMotion";
-import { Bitter, Mulish } from "next/font/google";
+import { bitter, mulish } from "@/lib/fonts";
 import { ConsultationCtaContent } from "../shared/ScheduleConsultationCta";
 import Image from "next/image";
-
-const bitter = Bitter({ subsets: ["latin"] });
-const mulish = Mulish({ subsets: ["latin"] });
 
 const ScheduleSection = () => {
   return (
@@ -21,7 +18,7 @@ const ScheduleSection = () => {
           }}
           initial={{ opacity: 0, y: 100 }}
         >
-          <div className="">
+          <div>
             <div className="flex justify-center mb-10">
               <div>
                 <h2
@@ -29,18 +26,18 @@ const ScheduleSection = () => {
                 >
                   Membership
                 </h2>
-                <hr className="h-[2px] my-0 bg-stone-950 border-0 w-28 mt-2 mb-4 "></hr>
+                <hr className="h-[2px] my-0 bg-stone-950 border-0 w-28 mt-2 mb-4" />
               </div>
             </div>
-            <div className="flex flex-col items-center justify-center gap-8 md:items-end md:flex-row md:gap-20 ">
+            <div className="flex flex-col items-center justify-center gap-8 md:items-end md:flex-row md:gap-20">
               <div className="flex justify-center">
                 <Image
-                  src="/assets/home/membership-logo-2025.png"
-                  alt="membership-logo"
-                  className=""
-                  rel="preload"
-                  height={200}
+                  src="/assets/home/optimized/membership-logo-2025.webp"
+                  alt="American Immigration Lawyers Association (AILA) Member Logo"
                   width={300}
+                  height={300}
+                  sizes="(max-width: 768px) 240px, 300px"
+                  className="w-[240px] md:w-[300px] h-auto"
                 />
               </div>
               <div className="max-w-64">
