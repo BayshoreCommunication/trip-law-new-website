@@ -15,11 +15,12 @@ const HeroSection = () => {
           />
           <img
             src="/assets/home/optimized/trip-low-hero-bg-for-mobile.webp"
-            alt="Trip Law Immigration Attorney Hardam Tripathi, Esq."
+            alt=""
+            aria-hidden="true"
             width={768}
             height={320}
             fetchPriority="high"
-            decoding="async"
+            decoding="sync"
             className="absolute inset-0 w-full h-full object-cover z-10"
           />
         </picture>
@@ -28,10 +29,10 @@ const HeroSection = () => {
           <SectionLayout>
             <div className="grid items-center grid-cols-1 md:grid-cols-3">
               <div className="col-span-2">
-                <p className="text-xl font-black text-center text-red-700 md:text-3xl md:text-left">
+                <p className="text-xl font-black text-center text-red-400 md:text-3xl md:text-left">
                   Giving You Advices That Matters
                 </p>
-                <hr className="h-[2px] my-2 bg-red-700 border-0 w-20 mx-auto md:mx-0" />
+                <hr className="h-[2px] my-2 bg-red-400 border-0 w-20 mx-auto md:mx-0" />
                 <h1
                   className={`text-[50px] md:text-[90px] font-[800] text-white text-center md:text-left leading-tight tracking-normal ${bitter.className}`}
                 >
@@ -50,7 +51,7 @@ const HeroSection = () => {
                   </Link>
                   <a
                     href="tel:+18635996735"
-                    className="flex items-center justify-center px-2 py-2 mb-2 text-sm font-medium text-white border border-white bg-none hover:bg-red-800 md:text-lg md:px-8 me-0 md:me-6"
+                    className="flex items-center justify-center px-2 py-2 mb-2 text-sm font-medium text-white border border-white bg-transparent hover:bg-red-800 md:text-lg md:px-8 me-0 md:me-6"
                   >
                     (863)-599-6735
                   </a>

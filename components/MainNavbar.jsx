@@ -16,10 +16,18 @@ import Link from "next/link";
 const MainNavbar = () => {
   const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [isDropdownVisible, setDropdownVisible] = useState(false);
+  const [isDesktopBlogOpen, setIsDesktopBlogOpen] = useState(false);
+  const [isMobileBlogOpen, setIsMobileBlogOpen] = useState(false);
 
   const handleCloseMenu = () => {
     setIsMenuOpen(false);
+    setIsMobileBlogOpen(false);
+  };
+
+  const handleDesktopKeyDown = (event) => {
+    if (event.key === "Escape") {
+      setIsDesktopBlogOpen(false);
+    }
   };
 
   return (
@@ -38,16 +46,18 @@ const MainNavbar = () => {
       </NavbarContent>
 
       <NavbarContent className="md:hidden" justify="end">
-        <Link href="/" onClick={handleCloseMenu}>
-          <Image
-            width={170}
-            height={39}
-            src="/assets/site-logo/trip-law-logo.webp"
-            alt="Trip Law"
-            className="object-contain cursor-pointer w-[170px] h-auto"
-            priority
-          />
-        </Link>
+        <NavbarItem>
+          <Link href="/" onClick={handleCloseMenu}>
+            <Image
+              width={170}
+              height={39}
+              src="/assets/site-logo/trip-law-logo.webp"
+              alt="Trip Law"
+              className="object-contain cursor-pointer w-[170px] h-auto"
+              priority
+            />
+          </Link>
+        </NavbarItem>
       </NavbarContent>
 
       <NavbarContent className="justify-center hidden gap-10 md:flex" />
@@ -56,6 +66,7 @@ const MainNavbar = () => {
           <NavbarItem key={nav.slug}>
             <Link
               href={nav.slug}
+              aria-current={pathname === nav.slug ? "page" : undefined}
               className={`nav-item ${pathname === nav.slug ? "active" : ""}`}
             >
               {nav.title}
@@ -80,63 +91,82 @@ const MainNavbar = () => {
           <NavbarItem key={nav.slug}>
             {nav.title === "Blog" ? (
               <div
-                className="relative inline-block"
-                onMouseEnter={() => setDropdownVisible(true)}
-                onMouseLeave={() => setDropdownVisible(false)}
+                className="relative inline-block group"
+                onMouseEnter={() => setIsDesktopBlogOpen(true)}
+                onMouseLeave={() => setIsDesktopBlogOpen(false)}
+                onKeyDown={handleDesktopKeyDown}
               >
-                <div className="group">
-                  <div className="flex items-center gap-1">
-                    <Link
-                      href={nav.slug}
-                      className={`nav-item ${
-                        pathname === nav.slug
-                          ? "border-b-2 border-solid border-black"
-                          : ""
+                <div className="flex items-center gap-1">
+                  <Link
+                    href={nav.slug}
+                    aria-current={pathname === nav.slug ? "page" : undefined}
+                    className={`nav-item ${
+                      pathname === nav.slug
+                        ? "border-b-2 border-solid border-black"
+                        : ""
+                    }`}
+                  >
+                    Blog
+                  </Link>
+                  <button
+                    type="button"
+                    aria-expanded={isDesktopBlogOpen}
+                    aria-controls="desktop-blog-submenu"
+                    aria-label="Toggle Blog submenu"
+                    onClick={() => setIsDesktopBlogOpen((prev) => !prev)}
+                    className="p-1 text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 rounded"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                      className={`size-4 font-extrabold transform transition-transform duration-200 ${
+                        isDesktopBlogOpen ? "rotate-0" : "rotate-180"
                       }`}
                     >
-                      Blog
-                    </Link>
-                    <span aria-hidden="true">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 24 24"
-                        fill="currentColor"
-                        className={`size-4 font-extrabold transform transition-transform duration-200 ${
-                          isDropdownVisible ? "rotate-0" : "rotate-180"
-                        }`}
+                      <path
+                        fillRule="evenodd"
+                        d="M11.47 7.72a.75.75 0 0 1 1.06 0l7.5 7.5a.75.75 0 1 1-1.06 1.06L12 9.31l-6.97 6.97a.75.75 0 0 1-1.06-1.06l7.5-7.5Z"
+                        clipRule="evenodd"
+                      />
+                    </svg>
+                  </button>
+                </div>
+                <div
+                  id="desktop-blog-submenu"
+                  className={`absolute w-48 p-4 bg-white rounded shadow-lg group-hover:block group-focus-within:block ${
+                    isDesktopBlogOpen ? "block" : "hidden"
+                  }`}
+                >
+                  <ul className="py-2">
+                    <li>
+                      <Link
+                        href="/news"
+                        onClick={() => setIsDesktopBlogOpen(false)}
+                        className="nav-item"
                       >
-                        <path
-                          fillRule="evenodd"
-                          d="M11.47 7.72a.75.75 0 0 1 1.06 0l7.5 7.5a.75.75 0 1 1-1.06 1.06L12 9.31l-6.97 6.97a.75.75 0 0 1-1.06-1.06l7.5-7.5Z"
-                          clipRule="evenodd"
-                        />
-                      </svg>
-                    </span>
-                  </div>
-                  <div className="absolute hidden w-48 p-4 bg-white rounded shadow-lg group-hover:block">
-                    <ul className="py-2">
-                      <li>
-                        <Link href="/news" className="nav-item">
-                          News
-                        </Link>
-                      </li>
-                      <li>
-                        <a
-                          href="https://podcasters.spotify.com/pod/show/theimmigrationzone"
-                          className="py-2 flex nav-item"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          Podcast
-                        </a>
-                      </li>
-                    </ul>
-                  </div>
+                        News
+                      </Link>
+                    </li>
+                    <li>
+                      <a
+                        href="https://podcasters.spotify.com/pod/show/theimmigrationzone"
+                        onClick={() => setIsDesktopBlogOpen(false)}
+                        className="py-2 flex nav-item"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Podcast
+                      </a>
+                    </li>
+                  </ul>
                 </div>
               </div>
             ) : (
               <Link
                 href={nav.slug}
+                aria-current={pathname === nav.slug ? "page" : undefined}
                 className={`nav-item ${pathname === nav.slug ? "active" : ""}`}
               >
                 {nav.title}
@@ -151,71 +181,75 @@ const MainNavbar = () => {
         {SITECONFIG?.mobileNav?.map((nav) => (
           <NavbarMenuItem key={nav.slug} className="mt-4 list-none">
             {nav.title === "Blog" ? (
-              <div
-                className="relative inline-block"
-                onMouseEnter={() => setDropdownVisible(true)}
-                onMouseLeave={() => setDropdownVisible(false)}
-              >
-                <div className="group">
-                  <div className="flex items-center gap-1">
-                    <Link
-                      href={nav.slug}
-                      onClick={handleCloseMenu}
-                      className={`nav-item list-none ${
-                        pathname === nav.slug
-                          ? "border-b-2 border-solid border-black"
-                          : ""
+              <div className="inline-block w-full">
+                <div className="flex items-center gap-2">
+                  <Link
+                    href={nav.slug}
+                    onClick={handleCloseMenu}
+                    aria-current={pathname === nav.slug ? "page" : undefined}
+                    className={`nav-item list-none ${
+                      pathname === nav.slug
+                        ? "border-b-2 border-solid border-black"
+                        : ""
+                    }`}
+                  >
+                    Blog
+                  </Link>
+                  <button
+                    type="button"
+                    aria-expanded={isMobileBlogOpen}
+                    aria-controls="mobile-blog-submenu"
+                    aria-label="Toggle Blog submenu"
+                    onClick={() => setIsMobileBlogOpen((prev) => !prev)}
+                    className="p-2 text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 rounded"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                      className={`size-4 font-extrabold transform transition-transform duration-200 ${
+                        isMobileBlogOpen ? "rotate-0" : "rotate-180"
                       }`}
                     >
-                      Blog
-                    </Link>
-                    <span aria-hidden="true">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 24 24"
-                        fill="currentColor"
-                        className={`size-4 font-extrabold transform transition-transform duration-200 ${
-                          isDropdownVisible ? "rotate-0" : "rotate-180"
-                        }`}
-                      >
-                        <path
-                          fillRule="evenodd"
-                          d="M11.47 7.72a.75.75 0 0 1 1.06 0l7.5 7.5a.75.75 0 1 1-1.06 1.06L12 9.31l-6.97 6.97a.75.75 0 0 1-1.06-1.06l7.5-7.5Z"
-                          clipRule="evenodd"
-                        />
-                      </svg>
-                    </span>
-                  </div>
-                  <div className="absolute hidden group-hover:block bg-white shadow-lg rounded p-2 z-50 w-[300px]">
-                    <ul className="py-2">
-                      <li>
-                        <Link
-                          onClick={handleCloseMenu}
-                          href="/news"
-                          className="py-2 flex nav-item"
-                        >
-                          News
-                        </Link>
-                      </li>
-                      <li>
-                        <a
-                          onClick={handleCloseMenu}
-                          href="https://podcasters.spotify.com/pod/show/theimmigrationzone"
-                          className="py-2 flex nav-item"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          Podcast
-                        </a>
-                      </li>
-                    </ul>
-                  </div>
+                      <path
+                        fillRule="evenodd"
+                        d="M11.47 7.72a.75.75 0 0 1 1.06 0l7.5 7.5a.75.75 0 1 1-1.06 1.06L12 9.31l-6.97 6.97a.75.75 0 0 1-1.06-1.06l7.5-7.5Z"
+                        clipRule="evenodd"
+                      />
+                    </svg>
+                  </button>
                 </div>
+                {isMobileBlogOpen && (
+                  <ul id="mobile-blog-submenu" className="pl-4 pt-2 space-y-1">
+                    <li>
+                      <Link
+                        onClick={handleCloseMenu}
+                        href="/news"
+                        className="py-1.5 flex nav-item"
+                      >
+                        News
+                      </Link>
+                    </li>
+                    <li>
+                      <a
+                        onClick={handleCloseMenu}
+                        href="https://podcasters.spotify.com/pod/show/theimmigrationzone"
+                        className="py-1.5 flex nav-item"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Podcast
+                      </a>
+                    </li>
+                  </ul>
+                )}
               </div>
             ) : (
               <Link
                 href={nav.slug}
                 onClick={handleCloseMenu}
+                aria-current={pathname === nav.slug ? "page" : undefined}
                 className={`nav-item list-none ${
                   pathname === nav.slug
                     ? "border-b-2 border-solid border-black"

@@ -9,7 +9,7 @@ import Image from "next/image";
 import { getPublishedBlogsWithStatic } from "@/components/static-blogs/blogs/staticBlogs";
 
 const NewsSection = async () => {
-  const blogPostData = await GetAllPostData();
+  const blogPostData = await GetAllPostData(1, 3);
   const publishedBlogs = getPublishedBlogsWithStatic(blogPostData).slice(0, 3);
 
   const postDate = (date) => {
@@ -17,6 +17,7 @@ const NewsSection = async () => {
       year: "numeric",
       month: "long",
       day: "numeric",
+      timeZone: "UTC",
     });
   };
 

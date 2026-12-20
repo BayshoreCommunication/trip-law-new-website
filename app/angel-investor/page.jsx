@@ -3,9 +3,9 @@ import HeroSection from "@/components/angel-investor/HeroSection";
 import Head from "next/head";
 
 export const metadata = {
-  title: "Understanding Angel Investors: Key Insights & Legal Considerations.",
+  title: "Understanding Angel Investors and the Legal Rules Involved",
   description:
-    "Learn what an angel investor is, their role in startup funding, and the legal aspects governed by Trip Law. Discover how angel investors offer early-stage capital, mentorship, and networking support, transforming the trajectory of new ventures while ensuring compliance with investment regulations.",
+    "Learn what angel investors do, who qualifies, how to build an investor profile and the legal rules for early-stage startup funding. Read the full guide.",
   alternates: {
     canonical: "/angel-investor",
   },

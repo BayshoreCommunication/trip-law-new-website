@@ -130,13 +130,18 @@ const ServiceSection = () => {
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover z-0"
                 />
+                <div
+                  className="absolute inset-0 z-[1] bg-[#1B2639]/75"
+                  aria-hidden="true"
+                />
                 <div className="relative z-10 p-6 items-start w-full">
-                  <div className="bg-[#1B2639] p-3 rounded-full bg-opacity-25 flex justify-center items-center mx-auto w-[60px] h-[60px]">
+                  <div className="bg-[#1B2639] p-3 rounded-full bg-opacity-50 flex justify-center items-center mx-auto w-[60px] h-[60px]">
                     <Image
                       width={item.iconWidth}
                       height={item.iconHeight}
                       src={item.icon}
-                      alt={`${item.title} icon`}
+                      alt=""
+                      aria-hidden="true"
                       className="mx-auto"
                     />
                   </div>
@@ -145,7 +150,7 @@ const ServiceSection = () => {
                   >
                     {item.title}
                   </h3>
-                  <p className="font-thin text-[1rem] text-white text-center">
+                  <p className="font-normal text-[1rem] text-white text-center">
                     {item.dec}
                   </p>
                 </div>

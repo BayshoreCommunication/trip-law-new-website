@@ -5,9 +5,9 @@ import SectionLayout from "@/components/shared/SectionLayout";
 import React from "react";
 
 export const metadata = {
-  title: "Immigration Tips, Success Stories & Legal News | Trip Law News",
+  title: "Stay Updated on U.S. Immigration News and Policy Changes",
   description:
-    "Stay informed with the latest U.S. immigration law news, expert tips, and insights from Trip Law. Our blog covers Green Cards, work visas (H-1B, EB-1), asylum, family sponsorship, and more. Get valuable advice from experienced immigration attorneys to guide your journey.",
+    "Follow Trip Law's immigration news for updates on USCIS policy, visa rules and court changes that may affect your case. Read more or call (863) 599-6735.",
   alternates: {
     canonical: "/news",
   },

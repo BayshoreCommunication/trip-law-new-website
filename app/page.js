@@ -10,16 +10,14 @@ import ServiceSection from "@/components/home/ServiceSection";
 import YoutubeVideoSection from "@/components/home/YoutubeVideoSection";
 import TripLawObligation from "@/components/shared/TripLawObligation";
 
+export const revalidate = 3600;
+
 export const metadata = {
-  title:
-    "Best Immigration Lawyer Lakeland, Florida | Green Card, Visa & Citizenship Attorneys",
+  title: "Need a Green Card or Visa? Talk to Our Lakeland Attorneys",
   description:
-    "Trip Law is a trusted immigration law firm dedicated to helping clients secure Green Cards, family sponsorships, employment visas (H-1B, L-1, EB-1, EB-2), and asylum. Our experienced Florida attorneys provide personalized legal support to guide you through every step of your U.S. immigration journey.",
+    "Trip Law helps families and businesses with green cards, work visas, asylum, citizenship and deportation defense. Book your free consultation: (863) 599-6735.",
   alternates: {
     canonical: "/",
-  },
-  openGraph: {
-    images: "/opengraph-image.jpg",
   },
 };
 

@@ -4,9 +4,9 @@ import HeroSection from "@/components/appointment/HeroSection";
 import Head from "next/head";
 
 export const metadata = {
-  title: "Schedule an Immigration Consultation | Expert U.S. Immigration Lawyers",
+  title: "Book Your Free Immigration Consultation in Minutes Today",
   description:
-    "Book your consultation with Trip Law, a trusted U.S. immigration law firm. Get expert advice on Green Cards, family sponsorship, work visas (H-1B, L-1), asylum, and more. Our experienced attorneys in Florida are here to guide you through every step of the immigration process.",
+    "Ready to start your immigration case? Schedule a free, no-obligation consultation with Trip Law online or call (863) 599-6735. Get clear answers fast.",
   alternates: {
     canonical: "/appointment",
   },

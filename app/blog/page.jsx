@@ -7,9 +7,9 @@ import { getPublishedBlogsWithStatic } from "@/components/static-blogs/blogs/sta
 import GetAllPostData from "@/lib/GetAllPostData";
 
 export const metadata = {
-  title: "Immigration Tips, Success Stories & Legal News | Trip Law Blog",
+  title: "Immigration Law Blog With Tips on Visas and Green Cards",
   description:
-    "Stay informed with the latest U.S. immigration law news, expert tips, and insights from Trip Law. Our blog covers Green Cards, work visas (H-1B, EB-1), asylum, family sponsorship, and more. Get valuable advice from experienced immigration attorneys to guide your journey.",
+    "Read Trip Law's immigration blog for plain-English guidance on green cards, E-2 visas, work visas, asylum and citizenship. Stay informed before you file.",
   alternates: {
     canonical: "/blog",
   },

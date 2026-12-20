@@ -1,5 +1,6 @@
 import React from "react";
 import { servicesData } from "@/config/data";
+import { SERVICE_METADATA } from "@/config/serviceMetadata";
 import parse from "html-react-parser";
 import { Link } from "@nextui-org/react";
 import SectionLayout from "@/components/shared/SectionLayout";
@@ -57,36 +58,39 @@ export const generateMetadata = ({ params }) => {
   if (!servicesDetails || servicesDetails.length === 0) {
     notFound();
   }
-  //console.log(servicesDetails);
+
+  const service = servicesDetails[0];
+  const meta = SERVICE_METADATA[service.slug];
+  const title =
+    meta?.title ||
+    service?.title ||
+    "What Immigration Services Does TripLaw Offer";
+  const description =
+    meta?.description ||
+    service?.sortTitle.slice(0, 200) ||
+    "Explore TripLaw's comprehensive immigration services, including visas, green cards, citizenship, and more. Find the right solution for your situation";
+
   return {
-    title:
-      servicesDetails[0]?.title ||
-      "What Immigration Services Does TripLaw Offer",
-    description:
-      servicesDetails[0]?.sortTitle.slice(0, 200) ||
-      "Explore TripLaw's comprehensive immigration services, including visas, green cards, citizenship, and more. Find the right solution for your situation",
+    title,
+    description,
     alternates: {
-      canonical: `/services/${servicesDetails[0]?.slug}`,
+      canonical: `/services/${service?.slug}`,
     },
     openGraph: {
-      title:
-        servicesDetails[0]?.title ||
-        "What Immigration Services Does TripLaw Offer",
-      description:
-        servicesDetails[0]?.sortTitle.slice(0, 200) ||
-        "Explore TripLaw's comprehensive immigration services, including visas, green cards, citizenship, and more. Find the right solution for your situation",
+      title,
+      description,
       images: [
         {
-          url: servicesDetails[0]?.icon,
+          url: service?.icon,
           width: 1200,
           height: 800,
-          alt: servicesDetails[0]?.title,
+          alt: service?.title,
         },
       ],
       siteName: "TripLaw",
       type: "article",
       locale: "en_US",
-      url: `https://www.trip-law.com/services/${servicesDetails[0]?.slug}`,
+      url: `https://www.trip-law.com/services/${service?.slug}`,
     },
   };
 };

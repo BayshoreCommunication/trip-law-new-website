@@ -1,14 +1,26 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 
 const YoutubeFacade = ({ videoId, title }) => {
   const [isLoaded, setIsLoaded] = useState(false);
+  const [thumbSrc, setThumbSrc] = useState(
+    `https://i.ytimg.com/vi/${videoId}/sddefault.jpg`
+  );
+  const iframeRef = useRef(null);
+
+  useEffect(() => {
+    if (isLoaded && iframeRef.current) {
+      iframeRef.current.focus();
+    }
+  }, [isLoaded]);
 
   if (isLoaded) {
     return (
       <div className="video-container rounded-sm shadow-md">
         <iframe
+          ref={iframeRef}
+          tabIndex={0}
           src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
@@ -27,12 +39,16 @@ const YoutubeFacade = ({ videoId, title }) => {
       className="video-container group relative block w-full cursor-pointer overflow-hidden rounded-sm bg-black shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-red-700"
     >
       <img
-        src={`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`}
-        alt={title}
+        src={thumbSrc}
+        onError={() =>
+          setThumbSrc(`https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`)
+        }
+        alt=""
+        aria-hidden="true"
         loading="lazy"
         decoding="async"
-        width={480}
-        height={360}
+        width={640}
+        height={480}
         className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
       />
       <span className="absolute inset-0 bg-black/20 transition-colors duration-300 group-hover:bg-black/30" />

@@ -7,10 +7,9 @@ import Head from "next/head";
 import Link from "next/link";
 
 export const metadata = {
-  title:
-    "Comprehensive U.S. Immigration Services | Green Cards, Visas & Asylum",
+  title: "Immigration Help for Families, Workers and Investors Now",
   description:
-    "Explore Trip Law's wide range of U.S. immigration services, including Green Cards, family sponsorship, employment-based visas (H-1B, EB-1, L-1), asylum,Citizenship,U visas, and more. Our Florida-based attorneys are dedicated to helping you through every step of your immigration journey.",
+    "Explore Trip Law's immigration services: family green cards, H-1B, L-1, O-1 and EB visas, asylum, VAWA, deportation defense, citizenship. Call (863) 599-6735.",
   alternates: {
     canonical: "/services",
   },
