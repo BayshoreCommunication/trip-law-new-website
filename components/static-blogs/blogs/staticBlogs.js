@@ -284,8 +284,35 @@ import {
   E2_VISA_BUSINESS_IDEAS_FEATURE_IMAGE_TITLE,
   E2_VISA_BUSINESS_IDEAS_SLUG,
 } from "./e2VisaBusinessIdeasThatMeetUscisRequirementsMeta";
+import {
+  O1_VS_H1B_ARTICLE_DESCRIPTION,
+  O1_VS_H1B_ARTICLE_TITLE,
+  O1_VS_H1B_FEATURE_IMAGE,
+  O1_VS_H1B_FEATURE_IMAGE_ALT,
+  O1_VS_H1B_FEATURE_IMAGE_CAPTION,
+  O1_VS_H1B_FEATURE_IMAGE_DESCRIPTION,
+  O1_VS_H1B_FEATURE_IMAGE_TITLE,
+  O1_VS_H1B_ISO_DATE,
+  O1_VS_H1B_SLUG,
+} from "./o1VisaVsH1bWhichIsBetterMeta";
 
 export const staticBlogs = [
+  {
+    slug: O1_VS_H1B_SLUG,
+    title: O1_VS_H1B_ARTICLE_TITLE,
+    body: O1_VS_H1B_ARTICLE_DESCRIPTION,
+    createdAt: O1_VS_H1B_ISO_DATE,
+    published: true,
+    featuredImage: {
+      image: {
+        url: O1_VS_H1B_FEATURE_IMAGE,
+      },
+      altText: O1_VS_H1B_FEATURE_IMAGE_ALT,
+      title: O1_VS_H1B_FEATURE_IMAGE_TITLE,
+      description: O1_VS_H1B_FEATURE_IMAGE_DESCRIPTION,
+      caption: O1_VS_H1B_FEATURE_IMAGE_CAPTION,
+    },
+  },
   {
     slug: E2_VISA_BUSINESS_IDEAS_SLUG,
     title: E2_VISA_BUSINESS_IDEAS_ARTICLE_TITLE,

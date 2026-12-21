@@ -46,47 +46,61 @@ const MainNavbar = () => {
       </NavbarContent>
 
       <NavbarContent className="md:hidden" justify="end">
-        <NavbarItem>
-          <Link href="/" onClick={handleCloseMenu}>
+        <NavbarItem className="shrink-0">
+          <Link href="/" onClick={handleCloseMenu} className="block shrink-0">
             <Image
               width={170}
               height={39}
               src="/assets/site-logo/trip-law-logo.webp"
               alt="Trip Law"
-              className="object-contain cursor-pointer w-[170px] h-auto"
+              unoptimized
+              className="object-contain cursor-pointer w-[170px] min-w-[170px] h-auto"
               priority
             />
           </Link>
         </NavbarItem>
       </NavbarContent>
 
-      <NavbarContent className="justify-center hidden gap-10 md:flex" />
-      <NavbarContent className="justify-center hidden gap-14 md:flex">
+      <NavbarContent
+        justify="end"
+        className="hidden md:flex flex-1 md:gap-6 lg:gap-10 xl:gap-14"
+      >
         {SITECONFIG?.mainNav?.left?.map((nav) => (
-          <NavbarItem key={nav.slug}>
+          <NavbarItem key={nav.slug} className="shrink-0">
             <Link
               href={nav.slug}
               aria-current={pathname === nav.slug ? "page" : undefined}
-              className={`nav-item ${pathname === nav.slug ? "active" : ""}`}
+              className={`nav-item whitespace-nowrap ${pathname === nav.slug ? "active" : ""}`}
             >
               {nav.title}
             </Link>
           </NavbarItem>
         ))}
+      </NavbarContent>
 
-        <NavbarItem>
-          <Link href="/">
+      <NavbarContent
+        justify="center"
+        className="hidden md:flex !flex-grow-0 !basis-auto shrink-0 px-4 lg:px-8"
+      >
+        <NavbarItem className="shrink-0">
+          <Link href="/" className="block shrink-0">
             <Image
               width={170}
               height={39}
               src="/assets/site-logo/trip-law-logo.webp"
               alt="Trip Law"
-              className="object-contain cursor-pointer w-[170px] h-auto"
+              unoptimized
+              className="object-contain cursor-pointer w-[170px] min-w-[170px] h-auto"
               priority
             />
           </Link>
         </NavbarItem>
+      </NavbarContent>
 
+      <NavbarContent
+        justify="start"
+        className="hidden md:flex flex-1 md:gap-6 lg:gap-10 xl:gap-14"
+      >
         {SITECONFIG?.mainNav?.right?.map((nav) => (
           <NavbarItem key={nav.slug}>
             {nav.title === "Blog" ? (
@@ -175,7 +189,6 @@ const MainNavbar = () => {
           </NavbarItem>
         ))}
       </NavbarContent>
-      <NavbarContent className="justify-center hidden gap-10 md:flex" />
 
       <NavbarMenu className="ml-0">
         {SITECONFIG?.mobileNav?.map((nav) => (
