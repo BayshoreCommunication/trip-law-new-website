@@ -1,5 +1,6 @@
 import Footer from "@/components/Footer";
 import MainNavbar from "@/components/MainNavbar";
+import ScrollToTop from "@/components/shared/ScrollToTop";
 import { mulish } from "@/lib/fonts";
 import "./globals.css";
 import { Providers } from "./providers";
@@ -18,6 +19,7 @@ export default function RootLayout({ children }) {
             {children}
             <Footer />
           </div>
+          <ScrollToTop />
         </Providers>
       </body>
     </html>
