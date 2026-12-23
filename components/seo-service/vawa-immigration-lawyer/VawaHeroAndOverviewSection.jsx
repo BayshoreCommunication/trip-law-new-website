@@ -1,79 +1,48 @@
 "use client";
-import React from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 import { bitter } from "@/lib/fonts";
 import { VAWA_IMAGE_METADATA } from "./vawaImagesMeta";
 
+const NumberCounter = ({ target = 15, suffix = "+", duration = 1800 }) => {
+  const [count, setCount] = useState(0);
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: "-50px" });
+
+  useEffect(() => {
+    if (!isInView) return;
+
+    let start = 0;
+    const end = parseInt(target, 10);
+    if (start === end) return;
+
+    const incrementTime = Math.max(Math.floor(duration / end), 20);
+    const timer = setInterval(() => {
+      start += 1;
+      setCount(start);
+      if (start >= end) clearInterval(timer);
+    }, incrementTime);
+
+    return () => clearInterval(timer);
+  }, [isInView, target, duration]);
+
+  return (
+    <span ref={ref} className="tabular-nums">
+      {count}
+      {suffix}
+    </span>
+  );
+};
+
 const guidanceFacts = [
-  {
-    text: "Attorney: Hardam Tripathi, Esq.",
-    icon: (
-      <path
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
-      />
-    ),
-  },
-  {
-    text: "Practice: U.S. Immigration and Nationality Law",
-    icon: (
-      <path
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        d="M19 21V10M5 21V10M3 10l9-7 9 7M4 21h16M9 21v-7a1 1 0 011-1h4a1 1 0 011 1v7"
-      />
-    ),
-  },
-  {
-    text: "Education: Juris Doctor, Western Michigan University",
-    icon: (
-      <path
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422A12.083 12.083 0 0118 20.055M12 14l-6.16-3.422A12.083 12.083 0 006 20.055"
-      />
-    ),
-  },
-  {
-    text: "Additional Education: Master of Policy, University of Florida",
-    icon: (
-      <path
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
-      />
-    ),
-  },
-  {
-    text: "Office Location: Lakeland, Florida",
-    icon: (
-      <>
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-        />
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-        />
-      </>
-    ),
-  },
-  {
-    text: "Phone: (863) 599-6735",
-    icon: (
-      <path
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-      />
-    ),
-  },
+  "Attorney: Hardam Tripathi, Esq.",
+  "Practice: U.S. Immigration and Nationality Law",
+  "Education: Juris Doctor, Western Michigan University",
+  "Additional Education: Master of Policy, University of Florida",
+  "Office Location: Lakeland, Florida",
+  "Phone: (863) 599-6735",
 ];
 
 export function VawaHeroSection() {
@@ -195,41 +164,127 @@ export function VawaHeroSection() {
               className="lg:col-span-5 w-full"
             >
               <div className="bg-[#091424]/95 backdrop-blur-xl border border-slate-700/70 hover:border-red-700/60 rounded-2xl p-6 sm:p-9 shadow-2xl shadow-black/80 transition-all duration-300">
-                <h2
-                  className={`text-xl sm:text-2xl font-bold text-white mb-5 ${bitter.className}`}
-                >
-                  Immigration Guidance From Trip Law
-                </h2>
                 <div className="flex flex-col divide-y divide-slate-800/80">
-                  {guidanceFacts.map((fact, idx) => (
-                    <div
-                      key={fact.text}
-                      className={`flex items-center gap-5 ${
-                        idx === 0
-                          ? "pb-4"
-                          : idx === guidanceFacts.length - 1
-                            ? "pt-4"
-                            : "py-4"
-                      }`}
-                    >
-                      <div className="flex-shrink-0 flex items-center justify-center w-11 h-11 rounded-xl bg-red-700/10 border border-red-700/30">
-                        <svg
-                          className="w-5 h-5 text-red-700"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="1.8"
-                          viewBox="0 0 24 24"
-                          aria-hidden="true"
-                          xmlns="http://www.w3.org/2000/svg"
-                        >
-                          {fact.icon}
-                        </svg>
-                      </div>
-                      <span className="text-white font-medium text-sm sm:text-base tracking-wide">
-                        {fact.text}
+                  <div className="flex items-center gap-5 pb-6">
+                    <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-red-700/10 border border-red-700/30">
+                      <svg
+                        className="w-6 h-6 sm:w-7 sm:h-7 text-red-700"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M12 15a4 4 0 100-8 4 4 0 000 8z"
+                        />
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M12 19l-2.5 2.5L10 18.5M12 19l2.5 2.5L14 18.5"
+                        />
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M6.3 8.3a8 8 0 000 7.4M17.7 8.3a8 8 0 010 7.4"
+                        />
+                      </svg>
+                    </div>
+
+                    <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                      <span
+                        className={`text-3xl sm:text-4xl font-bold text-red-700 ${bitter.className}`}
+                      >
+                        <NumberCounter target={15} suffix="+" />
+                      </span>
+                      <span className="text-white font-medium text-base sm:text-lg tracking-wide">
+                        Years Experience
                       </span>
                     </div>
-                  ))}
+                  </div>
+
+                  <div className="flex items-center gap-5 py-5">
+                    <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-red-700/10 border border-red-700/30">
+                      <svg
+                        className="w-6 h-6 text-red-700"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+                        />
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M12 14l-2 3h4l-2-3z"
+                        />
+                      </svg>
+                    </div>
+                    <span className="text-white font-medium text-base sm:text-lg tracking-wide">
+                      Attorney-Led Cases
+                    </span>
+                  </div>
+
+                  <div className="flex items-center gap-5 py-5">
+                    <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-red-700/10 border border-red-700/30">
+                      <svg
+                        className="w-6 h-6 text-red-700"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M19 21V10M5 21V10M3 10l9-7 9 7M4 21h16M9 21v-7a1 1 0 011-1h4a1 1 0 011 1v7"
+                        />
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M8 10h8"
+                        />
+                      </svg>
+                    </div>
+                    <span className="text-white font-medium text-base sm:text-lg tracking-wide">
+                      USCIS Interview Support
+                    </span>
+                  </div>
+
+                  <div className="flex items-center gap-5 pt-5">
+                    <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-red-700/10 border border-red-700/30">
+                      <svg
+                        className="w-6 h-6 text-red-700"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M5 4h10l1 4 3 2v6l-2 4-4 1-1-4-3-1-1-4-3-1V4z"
+                        />
+                        <circle cx="12" cy="11" r="1.5" fill="currentColor" />
+                      </svg>
+                    </div>
+                    <span className="text-white font-medium text-base sm:text-lg tracking-wide">
+                      Florida Immigration Practice
+                    </span>
+                  </div>
                 </div>
               </div>
             </motion.div>
@@ -237,27 +292,47 @@ export function VawaHeroSection() {
         </div>
       </section>
 
-      <section className="w-full py-8 lg:py-10 bg-[#F1F5FA] border-b border-slate-200">
+      <section className="w-full py-10 lg:py-14 bg-[#F1F5FA] border-b border-slate-200">
         <div className="w-full max-w-[1480px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14">
-          <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-            <div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-6 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
               <h2
-                className={`text-2xl sm:text-3xl font-bold text-[#0B1829] mb-2 ${bitter.className}`}
+                className={`text-2xl sm:text-3xl font-bold text-[#0B1829] mb-4 ${bitter.className}`}
               >
-                Request a Confidential VAWA Consultation
+                Immigration Guidance From Trip Law
               </h2>
-              <p className="text-slate-700 text-base sm:text-lg leading-relaxed">
-                Looking for a vawa immigration lawyer near me? You can contact
-                Trip Law to discuss your immigration concerns and ask about
-                possible VAWA options.
-              </p>
+              <ul className="space-y-3 text-slate-700 text-base sm:text-lg">
+                {guidanceFacts.map((fact) => (
+                  <li key={fact} className="flex items-start gap-3">
+                    <span className="mt-2.5 h-2 w-2 rounded-full bg-red-700 flex-shrink-0" />
+                    <span>{fact}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
-            <Link
-              href="/appointment"
-              className="flex-shrink-0 inline-flex items-center justify-center px-7 py-3.5 bg-red-700 hover:bg-red-800 text-white font-bold text-sm sm:text-base tracking-wider uppercase rounded-md sm:rounded-full shadow-lg transition-colors"
-            >
-              Schedule Consultation
-            </Link>
+
+            <div className="lg:col-span-6 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm flex flex-col justify-between h-full">
+              <div>
+                <h2
+                  className={`text-2xl sm:text-3xl font-bold text-[#0B1829] mb-4 ${bitter.className}`}
+                >
+                  Request a Confidential VAWA Consultation
+                </h2>
+                <p className="text-slate-700 text-base sm:text-lg leading-relaxed mb-6">
+                  Looking for a vawa immigration lawyer near me? You can contact
+                  Trip Law to discuss your immigration concerns and ask about
+                  possible VAWA options.
+                </p>
+              </div>
+              <div>
+                <Link
+                  href="/appointment"
+                  className="inline-flex items-center justify-center px-7 py-3.5 bg-red-700 hover:bg-red-800 text-white font-bold text-sm sm:text-base tracking-wider uppercase rounded-md sm:rounded-full shadow-lg transition-colors"
+                >
+                  Schedule Consultation
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>
