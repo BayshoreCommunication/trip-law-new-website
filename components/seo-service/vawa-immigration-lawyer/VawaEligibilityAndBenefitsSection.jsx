@@ -125,8 +125,14 @@ export function VawaBenefitsSection() {
             Filing a VAWA self-petition offers immediate legal safeguards while
             your case is pending, as well as potential long-term immigration
             benefits after approval. However, approval of Form I-360 does not
-            automatically grant a Green Card, work permit, or U.S. citizenship.
-            Your options depend on your eligibility, immigration status, and
+            automatically grant a Green Card, work permit, or{" "}
+            <Link
+              href="/immigration-lawyer-for-citizenship-lakeland"
+              className="font-semibold text-[#0B1829] underline decoration-red-700 underline-offset-4 hover:text-red-700"
+            >
+              U.S. citizenship
+            </Link>
+            . Your options depend on your eligibility, immigration status, and
             visa availability.
           </p>
 
@@ -175,14 +181,7 @@ export function VawaBenefitsSection() {
                 </li>
                 <li>
                   <span className="font-semibold text-slate-900">
-                    Path to{" "}
-                    <Link
-                      href="/immigration-lawyer-for-citizenship-lakeland"
-                      className="text-[#0B1829] underline decoration-red-700 underline-offset-4 hover:text-red-700"
-                    >
-                      U.S. citizenship
-                    </Link>
-                    :
+                    Path to U.S. citizenship:
                   </span>{" "}
                   After receiving a Green Card, you may become eligible to apply
                   for naturalization once you meet the required residency and
