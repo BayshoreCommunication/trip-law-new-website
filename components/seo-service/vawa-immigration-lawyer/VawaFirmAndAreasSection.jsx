@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { bitter } from "@/lib/fonts";
 import { VAWA_IMAGE_METADATA } from "./vawaImagesMeta";
 
@@ -79,12 +80,12 @@ const caseGroups = [
   {
     title: "Employment Based Immigration Cases We Manage",
     items: [
-      "H1B Visa",
-      "L 1 Visa",
-      "O 1 Visa",
-      "EB 1 Visa",
-      "EB 2 Visa",
-      "EB 3 Visa",
+      { label: "H1B Visa", href: "/h1b-visa-lawyer" },
+      { label: "L 1 Visa", href: "/immigration-lawyer-for-l1-visa" },
+      { label: "O 1 Visa", href: "/immigration-lawyer-for-o1-visa" },
+      { label: "EB 1 Visa", href: "/eb1-visa-lawyer-florida" },
+      { label: "EB 2 Visa", href: "/eb2-green-card-lawyer" },
+      { label: "EB 3 Visa", href: "/eb3-visa-lawyer" },
       "E2 Treaty Visa",
     ],
   },
@@ -242,14 +243,28 @@ export function VawaCasesWeHandleSection() {
                   {group.title}
                 </h3>
                 <ul className="space-y-2 text-slate-700 text-sm sm:text-base">
-                  {group.items.map((item) => (
-                    <li key={item} className="flex items-start gap-2.5">
-                      <span className="text-red-700 font-bold" aria-hidden="true">
-                        •
-                      </span>
-                      <span>{item}</span>
-                    </li>
-                  ))}
+                  {caseGroups &&
+                    group.items.map((item) => {
+                      const label = typeof item === "string" ? item : item.label;
+                      const href = typeof item === "string" ? null : item.href;
+                      return (
+                        <li key={label} className="flex items-start gap-2.5">
+                          <span className="text-red-700 font-bold" aria-hidden="true">
+                            •
+                          </span>
+                          {href ? (
+                            <Link
+                              href={href}
+                              className="font-semibold text-[#0B1829] underline decoration-red-700 underline-offset-4 hover:text-red-700"
+                            >
+                              {label}
+                            </Link>
+                          ) : (
+                            <span>{label}</span>
+                          )}
+                        </li>
+                      );
+                    })}
                 </ul>
               </div>
             ))}
