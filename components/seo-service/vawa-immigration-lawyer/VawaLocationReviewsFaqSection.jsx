@@ -136,6 +136,12 @@ export function VawaTestimonialsSection() {
               </div>
             ))}
           </div>
+
+          <p className="mt-8 text-slate-600 text-sm sm:text-base italic leading-relaxed text-center max-w-4xl mx-auto">
+            Disclaimer: Past results do not guarantee a similar outcome. Every
+            immigration case is unique and depends on its specific facts,
+            history, and circumstances.
+          </p>
         </div>
       </div>
     </section>
@@ -162,7 +168,13 @@ export function VawaFinalCtaSection() {
               evidence, confidentiality, or your next immigration step. Trip Law
               can review your circumstances, explain the self-petition process,
               and discuss the services available for your case. Call (863)
-              599-6735
+              599-6735.
+            </p>
+            <p className="text-slate-300 text-sm leading-relaxed">
+              Disclaimer: The information on this page is for general
+              informational purposes only and does not constitute legal advice.
+              Contacting Trip Law, P.A., calling, emailing, or requesting a
+              consultation does not establish an attorney-client relationship.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 pt-2">
               <a

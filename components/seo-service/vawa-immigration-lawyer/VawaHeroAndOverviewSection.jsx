@@ -97,15 +97,9 @@ export function VawaHeroSection() {
 
               <p className="text-slate-200 text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-3xl mb-6">
                 Trip Law, P.A. assists eligible individuals with VAWA
-                self-petitions and related immigration matters.{" "}
-                <Link
-                  href="/about"
-                  className="font-semibold text-white underline decoration-red-500 underline-offset-4 hover:text-red-300"
-                >
-                  Hardam Tripathi, Esq.
-                </Link>{" "}
-                handles U.S. immigration and nationality law matters. Our team
-                can review your circumstances, explain the eligibility
+                self-petitions and related immigration matters. Hardam Tripathi,
+                Esq. handles U.S. immigration and nationality law matters. Our
+                team can review your circumstances, explain the eligibility
                 requirements, and discuss the steps involved in preparing a Form
                 I-360 petition.
               </p>
@@ -302,7 +296,19 @@ export function VawaHeroSection() {
                 Immigration Guidance From Trip Law
               </h2>
               <ul className="space-y-3 text-slate-700 text-base sm:text-lg">
-                {guidanceFacts.map((fact) => (
+                <li className="flex items-start gap-3">
+                  <span className="mt-2.5 h-2 w-2 rounded-full bg-red-700 flex-shrink-0" />
+                  <span>
+                    Attorney:{" "}
+                    <Link
+                      href="/about"
+                      className="font-semibold text-[#0B1829] underline decoration-red-700 underline-offset-4 hover:text-red-700"
+                    >
+                      Hardam Tripathi, Esq.
+                    </Link>
+                  </span>
+                </li>
+                {guidanceFacts.slice(1).map((fact) => (
                   <li key={fact} className="flex items-start gap-3">
                     <span className="mt-2.5 h-2 w-2 rounded-full bg-red-700 flex-shrink-0" />
                     <span>{fact}</span>
