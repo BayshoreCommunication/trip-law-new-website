@@ -310,7 +310,7 @@ function BlogSidebar({ allBlogsData }) {
   const recentBlogs = getPublishedBlogsWithStatic(allBlogsData);
 
   return (
-    <div className="col-span-2 h-[100%] overflow-x-hidden overflow-y-scroll sm:col-span-1 md:h-[1000px]">
+    <div className="h-[100%] overflow-x-hidden overflow-y-scroll md:h-[1000px]">
       {recentBlogs.map((blogs, index) => (
         <Link
           className="mb-4 flex items-center gap-6"
@@ -464,7 +464,7 @@ export default function ConcurrentH1BEmploymentCanYouWorkTwoJobs({
       <section className="bg-white">
         <div className="mx-auto max-w-7xl px-4 py-10 md:px-6 md:py-14">
           <div className="grid grid-cols-1 gap-12 sm:grid-cols-3">
-            <article className="col-span-2 text-[#2C2C2C]">
+            <article className="col-span-1 text-[#2C2C2C] sm:col-span-2">
               <IntroPanel />
 
               <h1 className="mb-8 max-w-3xl border-b-2 border-[#C9A84C] pb-5 text-[34px] font-bold leading-tight text-[#1A2B4A] md:text-[42px]">
@@ -699,7 +699,9 @@ export default function ConcurrentH1BEmploymentCanYouWorkTwoJobs({
               </Paragraph>
             </article>
 
-            <BlogSidebar allBlogsData={allBlogsData} />
+            <aside className="col-span-1">
+              <BlogSidebar allBlogsData={allBlogsData} />
+            </aside>
           </div>
         </div>
       </section>
