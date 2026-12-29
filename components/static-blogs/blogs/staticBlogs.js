@@ -477,7 +477,7 @@ export const staticBlogs = [
     slug: CONCURRENT_H1B_EMPLOYMENT_CAN_YOU_WORK_TWO_JOBS_SLUG,
     title: CONCURRENT_H1B_EMPLOYMENT_CAN_YOU_WORK_TWO_JOBS_ARTICLE_TITLE,
     body: CONCURRENT_H1B_EMPLOYMENT_CAN_YOU_WORK_TWO_JOBS_ARTICLE_DESCRIPTION,
-    createdAt: "2026-09-27",
+    createdAt: "2026-12-29",
     published: true,
     featuredImage: {
       image: {
