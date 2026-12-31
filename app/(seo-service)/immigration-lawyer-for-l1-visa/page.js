@@ -135,7 +135,7 @@ export default function L1VisaLawyerPage() {
         tagline="PRACTICE AREAS & LOCATIONS"
         title="Immigration Cases We Handle Across Lakeland, FL"
         description="We handle a wide range of immigration matters for individuals, families and businesses throughout Lakeland, FL. Our attorneys provide personalized legal guidance based on your immigration goals and circumstances."
-        address="1820 Florida Ave S, Ste. C, Lakeland, FL 33803"
+        address="5304 Florida Ave S Ste. 406-I, Lakeland, FL 33813, United States"
         phone="(863)-599-6735"
         email="info@trip-law.com"
       />
@@ -147,7 +147,7 @@ export default function L1VisaLawyerPage() {
         phone="(863)-599-6735"
         email="info@trip-law.com"
         website="www.trip-law.com"
-        address="1820 Florida Ave S, Ste. C, Lakeland, FL 33803"
+        address="5304 Florida Ave S Ste. 406-I, Lakeland, FL 33813, United States"
         consultationLink="/appointment"
         rightImage="/assets/seo-service/trip-law.jpeg"
         rightImageAlt="Start Your L1 Visa Petition With Trip Law Today"

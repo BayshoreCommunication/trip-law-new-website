@@ -34,7 +34,7 @@ const PracticeAreasCitiesSection = ({
   tagline = 'PRACTICE AREAS & LOCATIONS',
   title = 'Practice Areas and Cities Trip Law Handles Across Florida',
   description = 'Comprehensive legal services. Statewide representation. Local knowledge you can trust.',
-  address = '1820 Florida Ave S, Ste. C, Lakeland, FL 33803',
+  address = '5304 Florida Ave S Ste. 406-I, Lakeland, FL 33813, United States',
   phone = '(863)-599-6735',
   email = 'info@trip-law.com',
 }) => {
@@ -183,7 +183,7 @@ const PracticeAreasCitiesSection = ({
               <div className="mt-5 rounded-2xl overflow-hidden border border-slate-700/80 h-[200px] w-full shadow-inner">
                 <iframe
                   title="Trip Law Lakeland Office Location Map"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3523.5188612151624!2d-81.95662768493196!3d27.97805598268153!2m3!1f0!f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88dd396b27e1d5eb%3A0x6b7fa579294e5e41!2s1820%20Florida%20Ave%20S%20ste%20c%2C%20Lakeland%2C%20FL%2033803!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus"
+                  src="https://maps.google.com/maps?q=5304+Florida+Ave+S+Ste.+406-I,+Lakeland,+FL+33813,+United+States&t=&z=15&ie=UTF8&iwloc=&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

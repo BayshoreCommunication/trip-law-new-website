@@ -157,10 +157,10 @@ const tVisaSchema = {
       ],
       address: {
         '@type': 'PostalAddress',
-        streetAddress: '1820 Florida Ave S, Suite C',
+        streetAddress: '5304 Florida Ave S Ste. 406-I',
         addressLocality: 'Lakeland',
         addressRegion: 'FL',
-        postalCode: '33803',
+        postalCode: '33813',
         addressCountry: 'US',
       },
       founder: {

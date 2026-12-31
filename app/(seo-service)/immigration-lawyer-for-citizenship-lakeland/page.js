@@ -142,7 +142,7 @@ export default function ImmigrationLawyerLakelandPage() {
         tagline="PRACTICE AREAS & LOCATIONS"
         title="Practice Areas and Cities Trip Law Handles Across Florida"
         description="Comprehensive legal services. Statewide representation. Local knowledge you can trust."
-        address="1820 Florida Ave S, Ste. C, Lakeland, FL 33803"
+        address="5304 Florida Ave S Ste. 406-I, Lakeland, FL 33813, United States"
         phone="(863)-599-6735"
         email="info@trip-law.com"
       />

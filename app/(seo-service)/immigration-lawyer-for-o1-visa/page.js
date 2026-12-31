@@ -135,7 +135,7 @@ export default function ImmigrationLawyerForO1VisaPage() {
         tagline="PRACTICE AREAS & LOCATIONS"
         title="Practice Areas and Cities TripLaw Handles Across Florida"
         description="TripLaw represents clients across Florida in O-1 visa cases and a full range of other immigration categories."
-        address="1820 Florida Ave S, Ste. C, Lakeland, FL 33803"
+        address="5304 Florida Ave S Ste. 406-I, Lakeland, FL 33813, United States"
         phone="(863)-599-6735"
         email="info@trip-law.com"
       />
@@ -147,7 +147,7 @@ export default function ImmigrationLawyerForO1VisaPage() {
         phone="(863)-599-6735"
         email="info@trip-law.com"
         website="www.trip-law.com"
-        address="1820 Florida Ave S, Ste. C, Lakeland, FL 33803"
+        address="5304 Florida Ave S Ste. 406-I, Lakeland, FL 33813, United States"
         consultationLink="/appointment"
         rightImage="/assets/seo-service/trip-law.jpeg"
         rightImageAlt="Start Your O-1 Visa Case With TripLaw Today"
